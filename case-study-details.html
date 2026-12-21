@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Case Study Details – VortixQ</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Inter:wght@400&display=swap" rel="stylesheet" />
+  <link rel="preload" href="assets/fonts/InterDisplay-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/InterDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="fonts.css" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="motion.css" />
   <link rel="stylesheet" href="about.css" />
@@ -29,7 +29,7 @@
           <span><strong>60%</strong> <span class="upper">Off</span></span>
         </span>
         <span>For a limited time!</span>
-        <a href="#pricing" class="promo__link">Grab Offer</a>
+        <a href="pricing.html" class="promo__link">Grab Offer</a>
       </div>
     </div>
 
@@ -44,20 +44,40 @@
         </a>
         <ul class="nav__links">
           <li><a href="about.html" class="nav__link nav__link--lg">About Us</a></li>
-          <li>
-            <button class="nav__link nav__link--lg nav__dropdown" onclick="location.href='feature.html'" type="button" aria-expanded="false">
+          <li class="nav__item">
+            <button class="nav__link nav__link--lg nav__dropdown" type="button" aria-expanded="false" aria-controls="menu-services">
+              Services
+              <img src="assets/arrow-down.svg" width="20" height="20" alt="" />
+            </button>
+            <div class="nav__menu" id="menu-services">
+              <a class="nav__menu-link nav__menu-link--all" href="services.html"><strong>All Services</strong><span>Explore everything we offer</span></a>
+              <a class="nav__menu-link" href="service-details.html?service=sales-automation"><span class="nav__menu-ico"><img src="assets/service/icon-sale-tag.svg" width="20" height="20" alt="" /></span><strong>Sales Automation</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=lead-management"><span class="nav__menu-ico"><img src="assets/service/icon-file-management.svg" width="20" height="20" alt="" /></span><strong>Lead Management</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=recruiting-systems"><span class="nav__menu-ico"><img src="assets/service/icon-new-job.svg" width="20" height="20" alt="" /></span><strong>Recruiting Systems</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=customer-data-platform"><span class="nav__menu-ico"><img src="assets/service/icon-database-restore.svg" width="20" height="20" alt="" /></span><strong>Customer Data Platform</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=payroll-management"><span class="nav__menu-ico"><img src="assets/service/icon-credit-card-pos.svg" width="20" height="20" alt="" /></span><strong>Payroll Management</strong></a>
+            </div>
+          </li>
+          <li class="nav__item">
+            <button class="nav__link nav__link--lg nav__dropdown" type="button" aria-expanded="false" aria-controls="menu-resource">
               Resource
               <img src="assets/arrow-down.svg" width="20" height="20" alt="" />
             </button>
+            <div class="nav__menu" id="menu-resource">
+              <a class="nav__menu-link" href="feature.html"><strong>Features</strong><span>Everything VortixQ can do</span></a>
+              <a class="nav__menu-link" href="integrations.html"><strong>Integrations</strong><span>Connect your favourite tools</span></a>
+              <a class="nav__menu-link" href="team.html"><strong>Our Team</strong><span>The people behind the product</span></a>
+              <a class="nav__menu-link" href="contact.html"><strong>Contact Us</strong><span>Talk to our team</span></a>
+            </div>
           </li>
-          <li><a href="case-study.html" class="nav__link">Case Study</a></li>
+          <li><a href="case-study.html" class="nav__link" aria-current="page">Case Study</a></li>
           <li><a href="pricing.html" class="nav__link">Pricing</a></li>
           <li><a href="blogs.html" class="nav__link">Blog</a></li>
         </ul>
       </div>
       <div class="nav__actions">
         <a href="signin.html" class="btn btn--outline-soft">Start for free</a>
-        <a href="#get-started" class="btn btn--dark">Get Started</a>
+        <a href="pricing.html" class="btn btn--dark">Get Started</a>
       </div>
       <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
         <span></span><span></span><span></span>
@@ -68,14 +88,37 @@
     <div class="mobile-menu" id="mobile-menu" hidden>
       <ul class="mobile-menu__links">
         <li><a href="about.html">About Us</a></li>
-        <li><a href="feature.html">Features</a></li>
-        <li><a href="case-study.html">Case Study</a></li>
+        <li class="mobile-menu__group">
+          <details>
+            <summary>Services</summary>
+            <ul>
+              <li><a href="services.html">All Services</a></li>
+              <li><a href="service-details.html?service=sales-automation">Sales Automation</a></li>
+              <li><a href="service-details.html?service=lead-management">Lead Management</a></li>
+              <li><a href="service-details.html?service=recruiting-systems">Recruiting Systems</a></li>
+              <li><a href="service-details.html?service=customer-data-platform">Customer Data Platform</a></li>
+              <li><a href="service-details.html?service=payroll-management">Payroll Management</a></li>
+            </ul>
+          </details>
+        </li>
+        <li class="mobile-menu__group">
+          <details>
+            <summary>Resource</summary>
+            <ul>
+              <li><a href="feature.html">Features</a></li>
+              <li><a href="integrations.html">Integrations</a></li>
+              <li><a href="team.html">Our Team</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </details>
+        </li>
+        <li><a href="case-study.html" aria-current="page">Case Study</a></li>
         <li><a href="pricing.html">Pricing</a></li>
         <li><a href="blogs.html">Blog</a></li>
       </ul>
       <div class="mobile-menu__actions">
         <a href="signin.html" class="btn btn--outline-soft">Start for free</a>
-        <a href="#get-started" class="btn btn--dark">Get Started</a>
+        <a href="pricing.html" class="btn btn--dark">Get Started</a>
       </div>
     </div>
   </header>
@@ -129,16 +172,16 @@
           <div class="sd-card">
             <h2 class="sd-card__title">All Categories</h2>
             <ul class="sd-cats">
-            <li><a href="#">SaaS Software</a><span>(24)</span></li>
-            <li><a href="#">Business</a><span>(20)</span></li>
-            <li><a href="#">Marketing Static</a><span>(19)</span></li>
-            <li><a href="#">Artificial Intelligent</a><span>(12)</span></li>
-            <li><a href="#">Skill Grow</a><span>(09)</span></li>
+            <li><a href="case-study.html">SaaS Software</a><span>(24)</span></li>
+            <li><a href="case-study.html">Business</a><span>(20)</span></li>
+            <li><a href="case-study.html">Marketing Static</a><span>(19)</span></li>
+            <li><a href="case-study.html">Artificial Intelligent</a><span>(12)</span></li>
+            <li><a href="case-study.html">Skill Grow</a><span>(09)</span></li>
             </ul>
           </div>
           <div class="sd-card">
             <h2 class="sd-card__title">All Tags</h2>
-            <div class="tag-cloud"><a href="#">Figma</a><a href="#">SEO</a><a href="#">SaaS</a><a href="#">Marketer</a><a href="#">Website</a><a href="#">Prototype</a><a href="#">Mobile App</a><a href="#">Digital Marketer</a></div>
+            <div class="tag-cloud"><a href="case-study.html">Figma</a><a href="case-study.html">SEO</a><a href="case-study.html">SaaS</a><a href="case-study.html">Marketer</a><a href="case-study.html">Website</a><a href="case-study.html">Prototype</a><a href="case-study.html">Mobile App</a><a href="case-study.html">Digital Marketer</a></div>
           </div>
           <div class="sd-banner">
             <img class="sd-banner__swirl" src="assets/sd/swirl1.svg" alt="" />
@@ -196,7 +239,7 @@
           <h2 id="faq-title" class="faq__title">Frequently<br />Asked Question</h2>
           <div class="faq__intro">
             <p>As we couldn't find anything on the market that checked those boxes, we decided to build our own recruiting software.Our tool is easy to set up.</p>
-            <a href="#get-started" class="btn btn--primary">Get Started Free</a>
+            <a href="signin.html" class="btn btn--primary">Get Started Free</a>
           </div>
         </div>
         <div class="faq__list">
@@ -260,7 +303,7 @@
               <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
-                <li><a href="#blog">Blogs</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
                 <li><a href="pricing.html">Pricing</a></li>
                 <li><a href="feature.html">Overview</a></li>
               </ul>
@@ -270,29 +313,29 @@
               <ul>
                 <li><a href="blogs.html">All Blogs</a></li>
                 <li><a href="team.html">Community</a></li>
-                <li><a href="#">Documentation</a></li>
+                <li><a href="integrations.html">Documentation</a></li>
                 <li><a href="case-study.html">Case Study</a><span class="footer__tag">Update</span></li>
-                <li><a href="#">Support &amp; Helps</a></li>
+                <li><a href="contact.html">Support &amp; Helps</a></li>
               </ul>
             </div>
             <div class="footer__col">
               <h2 class="footer__heading"><a href="feature.html">Features</a></h2>
               <ul>
-                <li><a href="#">Collaboration</a></li>
-                <li><a href="#integrations-title">Integration</a><span class="footer__tag">New</span></li>
-                <li><a href="#">Insights News</a></li>
-                <li><a href="#features">Analyze with AI</a></li>
-                <li><a href="#">AI Business Logic</a></li>
+                <li><a href="feature.html#features">Collaboration</a></li>
+                <li><a href="integrations.html">Integration</a><span class="footer__tag">New</span></li>
+                <li><a href="blogs.html">Insights News</a></li>
+                <li><a href="feature.html#features">Analyze with AI</a></li>
+                <li><a href="feature.html">AI Business Logic</a></li>
               </ul>
             </div>
             <div class="footer__col">
               <h2 class="footer__heading"><a href="services.html">Services</a></h2>
               <ul>
-                <li><a href="#">AI Automation</a></li>
-                <li><a href="#">Data Analytics</a><span class="footer__tag">New</span></li>
-                <li><a href="#">Payroll Management</a></li>
-                <li><a href="#">Recruiting Systems</a></li>
-                <li><a href="#">Lead Management</a></li>
+                <li><a href="service-details.html?service=sales-automation">AI Automation</a></li>
+                <li><a href="service-details.html?service=customer-data-platform">Data Analytics</a><span class="footer__tag">New</span></li>
+                <li><a href="service-details.html?service=payroll-management">Payroll Management</a></li>
+                <li><a href="service-details.html?service=recruiting-systems">Recruiting Systems</a></li>
+                <li><a href="service-details.html?service=lead-management">Lead Management</a></li>
               </ul>
             </div>
           </nav>
@@ -304,22 +347,22 @@
             <h2 class="footer__heading">Company</h2>
             <ul>
               <li><a href="about.html">About Us</a></li>
-              <li><a href="#">Newsroom</a></li>
-              <li><a href="#">Partners</a><span class="footer__tag">New</span></li>
+              <li><a href="blogs.html">Newsroom</a></li>
+              <li><a href="team.html#partners">Partners</a><span class="footer__tag">New</span></li>
               <li><a href="contact.html">Contact US</a></li>
             </ul>
           </div>
           <div class="footer__connect">
-            <form class="footer__form" onsubmit="event.preventDefault(); this.querySelector('button').textContent = 'Subscribed ✓';">
+            <form class="footer__form" novalidate>
               <label class="sr-only" for="footer-email">Email address</label>
               <input id="footer-email" class="footer__input" type="email" placeholder="Enter email" required />
               <button type="submit" class="footer__subscribe">Subscribe</button>
             </form>
             <ul class="footer__social">
-              <li><a href="#" aria-label="Facebook"><img src="assets/footer/facebook.svg" width="16.6667" height="16.6667" alt="" /></a></li>
-              <li><a href="#" aria-label="Instagram"><img src="assets/footer/instagram.svg" width="16.666" height="16.666" alt="" /></a></li>
-              <li><a href="#" aria-label="TikTok"><img src="assets/footer/tiktok.svg" width="13.3333" height="15" alt="" /></a></li>
-              <li><a href="#" aria-label="YouTube"><img src="assets/footer/youtube.svg" width="18.1006" height="15" alt="" /></a></li>
+              <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><img src="assets/footer/facebook.svg" width="16.6667" height="16.6667" alt="" /></a></li>
+              <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="assets/footer/instagram.svg" width="16.666" height="16.666" alt="" /></a></li>
+              <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><img src="assets/footer/tiktok.svg" width="13.3333" height="15" alt="" /></a></li>
+              <li><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><img src="assets/footer/youtube.svg" width="18.1006" height="15" alt="" /></a></li>
             </ul>
           </div>
         </div>
@@ -328,8 +371,8 @@
       <div class="footer__bottom">
         <p>©2025 – VortixQ All Rights Reserved.</p>
         <ul class="footer__legal">
-          <li><a href="#">Term and Conditions</a></li>
-          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="terms.html">Term and Conditions</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
         </ul>
       </div>
     </div>
@@ -344,6 +387,7 @@
     }));
   </script>
   <script src="layout.js"></script>
+  <script src="site.js"></script>
   <script src="vendor/gsap/gsap.min.js"></script>
   <script src="vendor/gsap/ScrollTrigger.min.js"></script>
   <script src="motion.js"></script>

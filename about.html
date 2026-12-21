@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>About Us – VortixQ</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Inter:wght@400&display=swap" rel="stylesheet" />
+  <link rel="preload" href="assets/fonts/InterDisplay-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/InterDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="fonts.css" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="motion.css" />
   <link rel="stylesheet" href="about.css" />
@@ -23,7 +23,7 @@
           <span><strong>60%</strong> <span class="upper">Off</span></span>
         </span>
         <span>For a limited time!</span>
-        <a href="#pricing" class="promo__link">Grab Offer</a>
+        <a href="pricing.html" class="promo__link">Grab Offer</a>
       </div>
     </div>
 
@@ -38,11 +38,31 @@
         </a>
         <ul class="nav__links">
           <li><a href="about.html" class="nav__link nav__link--lg" aria-current="page">About Us</a></li>
-          <li>
-            <button class="nav__link nav__link--lg nav__dropdown" onclick="location.href='feature.html'" type="button" aria-expanded="false">
+          <li class="nav__item">
+            <button class="nav__link nav__link--lg nav__dropdown" type="button" aria-expanded="false" aria-controls="menu-services">
+              Services
+              <img src="assets/arrow-down.svg" width="20" height="20" alt="" />
+            </button>
+            <div class="nav__menu" id="menu-services">
+              <a class="nav__menu-link nav__menu-link--all" href="services.html"><strong>All Services</strong><span>Explore everything we offer</span></a>
+              <a class="nav__menu-link" href="service-details.html?service=sales-automation"><span class="nav__menu-ico"><img src="assets/service/icon-sale-tag.svg" width="20" height="20" alt="" /></span><strong>Sales Automation</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=lead-management"><span class="nav__menu-ico"><img src="assets/service/icon-file-management.svg" width="20" height="20" alt="" /></span><strong>Lead Management</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=recruiting-systems"><span class="nav__menu-ico"><img src="assets/service/icon-new-job.svg" width="20" height="20" alt="" /></span><strong>Recruiting Systems</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=customer-data-platform"><span class="nav__menu-ico"><img src="assets/service/icon-database-restore.svg" width="20" height="20" alt="" /></span><strong>Customer Data Platform</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=payroll-management"><span class="nav__menu-ico"><img src="assets/service/icon-credit-card-pos.svg" width="20" height="20" alt="" /></span><strong>Payroll Management</strong></a>
+            </div>
+          </li>
+          <li class="nav__item">
+            <button class="nav__link nav__link--lg nav__dropdown" type="button" aria-expanded="false" aria-controls="menu-resource">
               Resource
               <img src="assets/arrow-down.svg" width="20" height="20" alt="" />
             </button>
+            <div class="nav__menu" id="menu-resource">
+              <a class="nav__menu-link" href="feature.html"><strong>Features</strong><span>Everything VortixQ can do</span></a>
+              <a class="nav__menu-link" href="integrations.html"><strong>Integrations</strong><span>Connect your favourite tools</span></a>
+              <a class="nav__menu-link" href="team.html"><strong>Our Team</strong><span>The people behind the product</span></a>
+              <a class="nav__menu-link" href="contact.html"><strong>Contact Us</strong><span>Talk to our team</span></a>
+            </div>
           </li>
           <li><a href="case-study.html" class="nav__link">Case Study</a></li>
           <li><a href="pricing.html" class="nav__link">Pricing</a></li>
@@ -51,7 +71,7 @@
       </div>
       <div class="nav__actions">
         <a href="signin.html" class="btn btn--outline-soft">Start for free</a>
-        <a href="#get-started" class="btn btn--dark">Get Started</a>
+        <a href="pricing.html" class="btn btn--dark">Get Started</a>
       </div>
       <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
         <span></span><span></span><span></span>
@@ -61,15 +81,38 @@
     <!-- Mobile menu -->
     <div class="mobile-menu" id="mobile-menu" hidden>
       <ul class="mobile-menu__links">
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="feature.html">Features</a></li>
+        <li><a href="about.html" aria-current="page">About Us</a></li>
+        <li class="mobile-menu__group">
+          <details>
+            <summary>Services</summary>
+            <ul>
+              <li><a href="services.html">All Services</a></li>
+              <li><a href="service-details.html?service=sales-automation">Sales Automation</a></li>
+              <li><a href="service-details.html?service=lead-management">Lead Management</a></li>
+              <li><a href="service-details.html?service=recruiting-systems">Recruiting Systems</a></li>
+              <li><a href="service-details.html?service=customer-data-platform">Customer Data Platform</a></li>
+              <li><a href="service-details.html?service=payroll-management">Payroll Management</a></li>
+            </ul>
+          </details>
+        </li>
+        <li class="mobile-menu__group">
+          <details>
+            <summary>Resource</summary>
+            <ul>
+              <li><a href="feature.html">Features</a></li>
+              <li><a href="integrations.html">Integrations</a></li>
+              <li><a href="team.html">Our Team</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </details>
+        </li>
         <li><a href="case-study.html">Case Study</a></li>
         <li><a href="pricing.html">Pricing</a></li>
         <li><a href="blogs.html">Blog</a></li>
       </ul>
       <div class="mobile-menu__actions">
         <a href="signin.html" class="btn btn--outline-soft">Start for free</a>
-        <a href="#get-started" class="btn btn--dark">Get Started</a>
+        <a href="pricing.html" class="btn btn--dark">Get Started</a>
       </div>
     </div>
   </header>
@@ -103,14 +146,14 @@
             <div class="story__body" style="background:#7a3cee">
               <div class="story__logo"><img src="assets/about/s1-mark.svg" width="16" height="32" alt="" /><img src="assets/about/s1-text.svg" width="102.667" height="32" alt="45 Degrees" /></div>
               <p class="story__text">Pizza to the Polls <strong>scaled its operations during the record-breaking 2020 election turnout</strong> using Qaxtix SaaS.</p>
-              <a href="#" class="story__link">Case Study <img src="assets/about/arrow-up-right.svg" width="20" height="20" alt="" /></a>
+              <a href="case-study-details.html" class="story__link">Case Study <img src="assets/about/arrow-up-right.svg" width="20" height="20" alt="" /></a>
             </div>
           </article>
           <article class="story story--flip">
             <div class="story__body" style="background:#ee563c">
               <div class="story__logo"><img src="assets/about/s2-mark.svg" width="20.488" height="24.585" alt="" /><img src="assets/about/s2-text.svg" width="51.732" height="24.585" alt="Eightball" /></div>
               <p class="story__text">Pizza to the Polls <strong>scaled its operations during the record-breaking 2020 election turnout</strong> using Qaxtix SaaS.</p>
-              <a href="#" class="story__link">Case Study <img src="assets/about/arrow-up-right.svg" width="20" height="20" alt="" /></a>
+              <a href="case-study-details.html" class="story__link">Case Study <img src="assets/about/arrow-up-right.svg" width="20" height="20" alt="" /></a>
             </div>
             <div class="story__img"><img src="assets/about/story-2.jpg" alt="" loading="lazy" /></div>
           </article>
@@ -119,7 +162,7 @@
             <div class="story__body" style="background:#2d6bdf">
               <div class="story__logo"><img src="assets/about/s3-mark.svg" width="22.857" height="27.429" alt="" /><img src="assets/about/s3-text.svg" width="46.857" height="27.429" alt="Radius" /></div>
               <p class="story__text">Pizza to the Polls <strong>scaled its operations during the record-breaking 2020 election turnout</strong> using Qaxtix SaaS.</p>
-              <a href="#" class="story__link">Case Study <img src="assets/about/arrow-up-right.svg" width="20" height="20" alt="" /></a>
+              <a href="case-study-details.html" class="story__link">Case Study <img src="assets/about/arrow-up-right.svg" width="20" height="20" alt="" /></a>
             </div>
           </article>
           <article class="story story--flip">
@@ -152,7 +195,7 @@
             <i style="--r:0;--c:3;opacity:.07"></i>
           </span><img src="assets/about/s4-text.svg" width="54" height="24" alt="PictelAI" /></div>
               <p class="story__text">Pizza to the Polls <strong>scaled its operations during the record-breaking 2020 election turnout</strong> using Qaxtix SaaS.</p>
-              <a href="#" class="story__link">Case Study <img src="assets/about/arrow-up-right.svg" width="20" height="20" alt="" /></a>
+              <a href="case-study-details.html" class="story__link">Case Study <img src="assets/about/arrow-up-right.svg" width="20" height="20" alt="" /></a>
             </div>
             <div class="story__img"><img src="assets/about/story-4.jpg" alt="" loading="lazy" /></div>
           </article>
@@ -199,7 +242,7 @@
           <h2 id="faq-title" class="faq__title">Frequently<br />Asked Question</h2>
           <div class="faq__intro">
             <p>As we couldn't find anything on the market that checked those boxes, we decided to build our own recruiting software.Our tool is easy to set up.</p>
-            <a href="#get-started" class="btn btn--primary">Get Started Free</a>
+            <a href="signin.html" class="btn btn--primary">Get Started Free</a>
           </div>
         </div>
         <div class="faq__list">
@@ -249,23 +292,23 @@
     <section class="news" aria-labelledby="news-title">
       <div class="news__head">
         <h2 id="news-title" class="news__title">Your Insight news Runway</h2>
-        <a href="#" class="news__more">See More</a>
+        <a href="blogs.html" class="news__more">See More</a>
       </div>
       <div class="news__grid">
           <article class="news-card">
             <div class="news-card__img"><img src="assets/about/news-1.jpg" alt="" loading="lazy" /></div>
             <h3 class="news-card__title">Sending International wires though Paument</h3>
-            <a href="#" class="news-card__btn">Read the Story</a>
+            <a href="blog-details.html" class="news-card__btn">Read the Story</a>
           </article>
           <article class="news-card">
             <div class="news-card__img"><img src="assets/about/news-2.jpg" alt="" loading="lazy" /></div>
             <h3 class="news-card__title">Sending International wires though Paument</h3>
-            <a href="#" class="news-card__btn">Read the Story</a>
+            <a href="blog-details.html" class="news-card__btn">Read the Story</a>
           </article>
           <article class="news-card">
             <div class="news-card__img"><img src="assets/about/news-3.jpg" alt="" loading="lazy" /></div>
             <h3 class="news-card__title">Sending International wires though Paument</h3>
-            <a href="#" class="news-card__btn">Read the Story</a>
+            <a href="blog-details.html" class="news-card__btn">Read the Story</a>
           </article>
       </div>
     </section>
@@ -298,7 +341,7 @@
               <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
-                <li><a href="#blog">Blogs</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
                 <li><a href="pricing.html">Pricing</a></li>
                 <li><a href="feature.html">Overview</a></li>
               </ul>
@@ -308,29 +351,29 @@
               <ul>
                 <li><a href="blogs.html">All Blogs</a></li>
                 <li><a href="team.html">Community</a></li>
-                <li><a href="#">Documentation</a></li>
+                <li><a href="integrations.html">Documentation</a></li>
                 <li><a href="case-study.html">Case Study</a><span class="footer__tag">Update</span></li>
-                <li><a href="#">Support &amp; Helps</a></li>
+                <li><a href="contact.html">Support &amp; Helps</a></li>
               </ul>
             </div>
             <div class="footer__col">
               <h2 class="footer__heading"><a href="feature.html">Features</a></h2>
               <ul>
-                <li><a href="#">Collaboration</a></li>
-                <li><a href="#integrations-title">Integration</a><span class="footer__tag">New</span></li>
-                <li><a href="#">Insights News</a></li>
-                <li><a href="#features">Analyze with AI</a></li>
-                <li><a href="#">AI Business Logic</a></li>
+                <li><a href="feature.html#features">Collaboration</a></li>
+                <li><a href="integrations.html">Integration</a><span class="footer__tag">New</span></li>
+                <li><a href="blogs.html">Insights News</a></li>
+                <li><a href="feature.html#features">Analyze with AI</a></li>
+                <li><a href="feature.html">AI Business Logic</a></li>
               </ul>
             </div>
             <div class="footer__col">
               <h2 class="footer__heading"><a href="services.html">Services</a></h2>
               <ul>
-                <li><a href="#">AI Automation</a></li>
-                <li><a href="#">Data Analytics</a><span class="footer__tag">New</span></li>
-                <li><a href="#">Payroll Management</a></li>
-                <li><a href="#">Recruiting Systems</a></li>
-                <li><a href="#">Lead Management</a></li>
+                <li><a href="service-details.html?service=sales-automation">AI Automation</a></li>
+                <li><a href="service-details.html?service=customer-data-platform">Data Analytics</a><span class="footer__tag">New</span></li>
+                <li><a href="service-details.html?service=payroll-management">Payroll Management</a></li>
+                <li><a href="service-details.html?service=recruiting-systems">Recruiting Systems</a></li>
+                <li><a href="service-details.html?service=lead-management">Lead Management</a></li>
               </ul>
             </div>
           </nav>
@@ -342,22 +385,22 @@
             <h2 class="footer__heading">Company</h2>
             <ul>
               <li><a href="about.html">About Us</a></li>
-              <li><a href="#">Newsroom</a></li>
-              <li><a href="#">Partners</a><span class="footer__tag">New</span></li>
+              <li><a href="blogs.html">Newsroom</a></li>
+              <li><a href="team.html#partners">Partners</a><span class="footer__tag">New</span></li>
               <li><a href="contact.html">Contact US</a></li>
             </ul>
           </div>
           <div class="footer__connect">
-            <form class="footer__form" onsubmit="event.preventDefault(); this.querySelector('button').textContent = 'Subscribed ✓';">
+            <form class="footer__form" novalidate>
               <label class="sr-only" for="footer-email">Email address</label>
               <input id="footer-email" class="footer__input" type="email" placeholder="Enter email" required />
               <button type="submit" class="footer__subscribe">Subscribe</button>
             </form>
             <ul class="footer__social">
-              <li><a href="#" aria-label="Facebook"><img src="assets/footer/facebook.svg" width="16.6667" height="16.6667" alt="" /></a></li>
-              <li><a href="#" aria-label="Instagram"><img src="assets/footer/instagram.svg" width="16.666" height="16.666" alt="" /></a></li>
-              <li><a href="#" aria-label="TikTok"><img src="assets/footer/tiktok.svg" width="13.3333" height="15" alt="" /></a></li>
-              <li><a href="#" aria-label="YouTube"><img src="assets/footer/youtube.svg" width="18.1006" height="15" alt="" /></a></li>
+              <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><img src="assets/footer/facebook.svg" width="16.6667" height="16.6667" alt="" /></a></li>
+              <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="assets/footer/instagram.svg" width="16.666" height="16.666" alt="" /></a></li>
+              <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><img src="assets/footer/tiktok.svg" width="13.3333" height="15" alt="" /></a></li>
+              <li><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><img src="assets/footer/youtube.svg" width="18.1006" height="15" alt="" /></a></li>
             </ul>
           </div>
         </div>
@@ -366,8 +409,8 @@
       <div class="footer__bottom">
         <p>©2025 – VortixQ All Rights Reserved.</p>
         <ul class="footer__legal">
-          <li><a href="#">Term and Conditions</a></li>
-          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="terms.html">Term and Conditions</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
         </ul>
       </div>
     </div>
@@ -445,6 +488,7 @@
     })();
   </script>
   <script src="layout.js"></script>
+  <script src="site.js"></script>
   <script src="vendor/gsap/gsap.min.js"></script>
   <script src="vendor/gsap/ScrollTrigger.min.js"></script>
   <script src="motion.js"></script>

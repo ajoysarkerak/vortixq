@@ -82,7 +82,7 @@
   toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
   menu.addEventListener('click', e => { if (e.target.closest('a')) setOpen(false); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('is-open')) { setOpen(false); toggle.focus(); } });
-  matchMedia('(min-width: 961px)').addEventListener('change', e => { if (e.matches) setOpen(false); });
+  matchMedia('(min-width: 1261px)').addEventListener('change', e => { if (e.matches) setOpen(false); });
 })();
 
 // ---- Team accordion: click a card to open it, the rest fold ----

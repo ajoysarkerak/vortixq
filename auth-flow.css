@@ -5,18 +5,18 @@
 .auth-forgot .signin__head h1, .auth-reset .signin__head h1 { color: #0f172a; }
 .fp__email { display: flex; align-items: flex-end; gap: 12px; }
 .fp__email .signin__field { flex: 1; color: #334155; }
-.fp__send { height: 48px; padding: 0 24px; border: 0; border-radius: 8px; background: #0f172a; cursor: pointer; font: 400 16px "DM Sans", "Onest", sans-serif; letter-spacing: -0.005em; color: #fff; transition: background .25s; }
+.fp__send { height: 48px; padding: 0 24px; border: 0; border-radius: 8px; background: #0f172a; cursor: pointer; font: 400 16px var(--font); letter-spacing: -0.005em; color: #fff; transition: background .25s; }
 .fp__send:hover { background: #1e293b; }
 .fp__send:disabled { opacity: .55; cursor: default; }
 .fp__code { margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; }
-.fp__code legend { width: 100%; padding: 0; margin-bottom: 8px; font: 400 16px "Onest", sans-serif; letter-spacing: -0.01em; color: #0f172a; }
+.fp__code legend { width: 100%; padding: 0; margin-bottom: 8px; font: 400 16px var(--font); letter-spacing: -0.01em; color: #0f172a; }
 .fp__boxes { display: flex; gap: 12px; }
-.fp__boxes input { width: 48px; height: 48px; padding: 0; text-align: center; border: 1px solid #f1f2f4; border-radius: 8px; background: #fafafa; outline: none; font: 400 16px "DM Sans", "Onest", sans-serif; color: #334155; caret-color: #e43131; transition: border-color .2s, box-shadow .2s; }
+.fp__boxes input { width: 48px; height: 48px; padding: 0; text-align: center; border: 1px solid #f1f2f4; border-radius: 8px; background: #fafafa; outline: none; font: 400 16px var(--font); color: #334155; caret-color: #e43131; transition: border-color .2s, box-shadow .2s; }
 .fp__boxes input::placeholder { color: #334155; }
 .fp__boxes input:focus { border-color: #7a3cee; box-shadow: 0 0 0 3px rgba(122,60,238,.12); }
 .fp__boxes input:focus::placeholder { color: transparent; }
 .fp__boxes.is-invalid input { border-color: #e5484d; }
-.fp__resend { margin: 4px 0 0; text-align: center; font: 400 16px "Onest", sans-serif; letter-spacing: -0.01em; color: #0f172a; }
+.fp__resend { margin: 4px 0 0; text-align: center; font: 400 16px var(--font); letter-spacing: -0.01em; color: #0f172a; }
 .fp__timer { color: #334155; }
 .fp__timer b { font-weight: 400; color: #fe3939; }
 .fp__again { padding: 0; border: 0; background: none; cursor: pointer; font: inherit; color: #7a3cee; text-decoration: underline; }
@@ -27,9 +27,9 @@
 .auth-reset .signin__field > label { color: #0f172a; }
 .done { display: flex; flex-direction: column; align-items: center; gap: 32px; }
 .done__art { display: block; }
-.done__head h1 { font-family: "DM Sans", "Onest", sans-serif !important; font-weight: 600 !important; color: #101010 !important; letter-spacing: -1px; }
-.done__head p { font: 400 16px/22px "DM Sans", "Onest", sans-serif !important; letter-spacing: -0.005em; color: #434343; }
-.done__back { width: 100%; height: 48px; display: grid; place-items: center; border-radius: 6px; background: #20005c; text-decoration: none; font: 400 16px "DM Sans", "Onest", sans-serif; letter-spacing: -0.005em; color: #fff; transition: background .25s; }
+.done__head h1 { font-family: var(--font) !important; font-weight: 600 !important; color: #101010 !important; letter-spacing: -1px; }
+.done__head p { font: 400 16px/22px var(--font) !important; letter-spacing: -0.005em; color: #434343; }
+.done__back { width: 100%; height: 48px; display: grid; place-items: center; border-radius: 6px; background: #20005c; text-decoration: none; font: 400 16px var(--font); letter-spacing: -0.005em; color: #fff; transition: background .25s; }
 .done__back:hover { background: #330191; }
 .auth-done .signin__card { gap: 0; filter: drop-shadow(4px 4px 20px rgba(0,0,0,.04)); }
 @media (max-width: 700px) {

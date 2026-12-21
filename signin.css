@@ -3,27 +3,27 @@
 .signin { position: relative; display: flex; justify-content: center; padding: 169px var(--gutter) 127px; }
 .signin__card { width: 645px; max-width: 100%; display: flex; flex-direction: column; gap: 24px; padding: 60px 48px; background: #fff; border-radius: 12px; filter: drop-shadow(4px 4px 16px rgba(0,0,0,.05)); }
 .signin__head { display: flex; flex-direction: column; gap: 11px; text-align: center; letter-spacing: -0.01em; }
-.signin__head h1 { margin: 0; font: 500 28px/38px "Onest", sans-serif; color: #0f172a; }
-.signin__head p { margin: 0; font: 400 16px/24px "Onest", sans-serif; color: #434343; }
+.signin__head h1 { margin: 0; font: 500 28px/38px var(--font); color: #0f172a; }
+.signin__head p { margin: 0; font: 400 16px/24px var(--font); color: #434343; }
 .signin__form { display: flex; flex-direction: column; gap: 24px; }
-.signin__field { display: flex; flex-direction: column; gap: 8px; font: 400 16px/17px "Onest", sans-serif; letter-spacing: -0.01em; color: #434343; }
+.signin__field { display: flex; flex-direction: column; gap: 8px; font: 400 16px/17px var(--font); letter-spacing: -0.01em; color: #434343; }
 .signin__input { height: 48px; display: flex; align-items: center; gap: 9px; padding: 0 14px; background: #fafafa; border: 1px solid #f1f2f4; border-radius: 8px; transition: border-color .25s, box-shadow .25s; }
 .signin__input:focus-within { border-color: #7a3cee; box-shadow: 0 0 0 3px rgba(122,60,238,.12); }
 .signin__input.is-invalid { border-color: #e5484d; }
-.signin__input input { flex: 1; min-width: 0; border: 0; background: none; outline: none; font: 400 16px/24px "Onest", sans-serif; letter-spacing: -0.01em; color: #0f172a; }
+.signin__input input { flex: 1; min-width: 0; border: 0; background: none; outline: none; font: 400 16px/24px var(--font); letter-spacing: -0.01em; color: #0f172a; }
 .signin__input input::placeholder { color: #a0aec0; }
-.signin__continue { height: 48px; border: 0; border-radius: 8px; background: #330191; cursor: pointer; font: 400 16px "Onest", sans-serif; letter-spacing: -0.01em; color: #fff; transition: background .3s; }
+.signin__continue { height: 48px; border: 0; border-radius: 8px; background: #330191; cursor: pointer; font: 400 16px var(--font); letter-spacing: -0.01em; color: #fff; transition: background .3s; }
 .signin__continue:hover { background: #4a12b8; }
-.signin__status { margin: -12px 0 0; text-align: center; font: 400 15px/22px "Onest", sans-serif; color: #330191; }
+.signin__status { margin: -12px 0 0; text-align: center; font: 400 15px/22px var(--font); color: #330191; }
 .signin__status:empty { display: none; }
 .signin__alt { display: flex; flex-direction: column; gap: 12px; }
-.signin__or { display: flex; align-items: center; gap: 19px; font: 400 16px "DM Sans", "Onest", sans-serif; color: #434343; }
+.signin__or { display: flex; align-items: center; gap: 19px; font: 400 16px var(--font); color: #434343; }
 .signin__or::before, .signin__or::after { content: ""; flex: 1; height: 1px; background: #eeeff2; }
 .signin__social { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 8px; }
-.signin__social button { height: 48px; display: flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 6px; background: #f9fafb; cursor: pointer; font: 400 16px "Onest", sans-serif; letter-spacing: -0.01em; color: #0f172a; transition: background .25s; }
+.signin__social button { height: 48px; display: flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 6px; background: #f9fafb; cursor: pointer; font: 400 16px var(--font); letter-spacing: -0.01em; color: #0f172a; transition: background .25s; }
 .signin__social button:hover { background: #eeeff2; }
 .signin__g { width: 20px; height: 20px; display: grid; place-items: center; }
-.signin__legal { margin: 0; text-align: center; font: 400 16px/24px "Onest", sans-serif; color: #434343; }
+.signin__legal { margin: 0; text-align: center; font: 400 16px/24px var(--font); color: #434343; }
 .signin__legal a { color: #0f172a; }
 .signin__legal a:hover { color: var(--purple); }
 @media (max-width: 700px) {

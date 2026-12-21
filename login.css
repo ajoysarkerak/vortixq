@@ -4,10 +4,10 @@
 .signin__sub { font-size: 18px !important; line-height: normal !important; }
 .login__fields { display: flex; flex-direction: column; gap: 12px; }
 .login__fields .signin__field > label { color: #434343; }
-.signin__input input[type="password"]::placeholder { font-family: "DM Sans", "Onest", sans-serif; letter-spacing: -0.005em; }
+.signin__input input[type="password"]::placeholder { font-family: var(--font); letter-spacing: -0.005em; }
 .login__eye { width: 20px; height: 20px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; opacity: .85; transition: opacity .2s; }
 .login__eye:hover { opacity: 1; }
-.login__row { display: flex; align-items: center; justify-content: space-between; margin-top: 0; font: 400 16px "Onest", sans-serif; letter-spacing: -0.01em; color: #434343; }
+.login__row { display: flex; align-items: center; justify-content: space-between; margin-top: 0; font: 400 16px var(--font); letter-spacing: -0.01em; color: #434343; }
 .login__remember { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
 .login__remember input { position: absolute; opacity: 0; pointer-events: none; }
 .login__box { position: relative; width: 16px; height: 16px; display: grid; place-items: center; }

@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Forgot Password – VortixQ</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Inter:wght@400&display=swap" rel="stylesheet" />
+  <link rel="preload" href="assets/fonts/InterDisplay-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/InterDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="fonts.css" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="motion.css" />
   <link rel="stylesheet" href="about.css" />
@@ -26,7 +26,7 @@
           <span><strong>60%</strong> <span class="upper">Off</span></span>
         </span>
         <span>For a limited time!</span>
-        <a href="#pricing" class="promo__link">Grab Offer</a>
+        <a href="pricing.html" class="promo__link">Grab Offer</a>
       </div>
     </div>
 
@@ -40,12 +40,32 @@
           <img src="assets/wordmark.svg" width="88.5385" height="18.0617" alt="VortixQ" />
         </a>
         <ul class="nav__links">
-          <li><a href="about.html" class="nav__link nav__link--lg" aria-current="page">About Us</a></li>
-          <li>
-            <button class="nav__link nav__link--lg nav__dropdown" onclick="location.href='feature.html'" type="button" aria-expanded="false">
+          <li><a href="about.html" class="nav__link nav__link--lg">About Us</a></li>
+          <li class="nav__item">
+            <button class="nav__link nav__link--lg nav__dropdown" type="button" aria-expanded="false" aria-controls="menu-services">
+              Services
+              <img src="assets/arrow-down.svg" width="20" height="20" alt="" />
+            </button>
+            <div class="nav__menu" id="menu-services">
+              <a class="nav__menu-link nav__menu-link--all" href="services.html"><strong>All Services</strong><span>Explore everything we offer</span></a>
+              <a class="nav__menu-link" href="service-details.html?service=sales-automation"><span class="nav__menu-ico"><img src="assets/service/icon-sale-tag.svg" width="20" height="20" alt="" /></span><strong>Sales Automation</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=lead-management"><span class="nav__menu-ico"><img src="assets/service/icon-file-management.svg" width="20" height="20" alt="" /></span><strong>Lead Management</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=recruiting-systems"><span class="nav__menu-ico"><img src="assets/service/icon-new-job.svg" width="20" height="20" alt="" /></span><strong>Recruiting Systems</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=customer-data-platform"><span class="nav__menu-ico"><img src="assets/service/icon-database-restore.svg" width="20" height="20" alt="" /></span><strong>Customer Data Platform</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=payroll-management"><span class="nav__menu-ico"><img src="assets/service/icon-credit-card-pos.svg" width="20" height="20" alt="" /></span><strong>Payroll Management</strong></a>
+            </div>
+          </li>
+          <li class="nav__item">
+            <button class="nav__link nav__link--lg nav__dropdown" type="button" aria-expanded="false" aria-controls="menu-resource">
               Resource
               <img src="assets/arrow-down.svg" width="20" height="20" alt="" />
             </button>
+            <div class="nav__menu" id="menu-resource">
+              <a class="nav__menu-link" href="feature.html"><strong>Features</strong><span>Everything VortixQ can do</span></a>
+              <a class="nav__menu-link" href="integrations.html"><strong>Integrations</strong><span>Connect your favourite tools</span></a>
+              <a class="nav__menu-link" href="team.html"><strong>Our Team</strong><span>The people behind the product</span></a>
+              <a class="nav__menu-link" href="contact.html"><strong>Contact Us</strong><span>Talk to our team</span></a>
+            </div>
           </li>
           <li><a href="case-study.html" class="nav__link">Case Study</a></li>
           <li><a href="pricing.html" class="nav__link">Pricing</a></li>
@@ -54,7 +74,7 @@
       </div>
       <div class="nav__actions">
         <a href="signin.html" class="btn btn--outline-soft">Start for free</a>
-        <a href="#get-started" class="btn btn--dark">Get Started</a>
+        <a href="pricing.html" class="btn btn--dark">Get Started</a>
       </div>
       <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
         <span></span><span></span><span></span>
@@ -65,14 +85,37 @@
     <div class="mobile-menu" id="mobile-menu" hidden>
       <ul class="mobile-menu__links">
         <li><a href="about.html">About Us</a></li>
-        <li><a href="feature.html">Features</a></li>
+        <li class="mobile-menu__group">
+          <details>
+            <summary>Services</summary>
+            <ul>
+              <li><a href="services.html">All Services</a></li>
+              <li><a href="service-details.html?service=sales-automation">Sales Automation</a></li>
+              <li><a href="service-details.html?service=lead-management">Lead Management</a></li>
+              <li><a href="service-details.html?service=recruiting-systems">Recruiting Systems</a></li>
+              <li><a href="service-details.html?service=customer-data-platform">Customer Data Platform</a></li>
+              <li><a href="service-details.html?service=payroll-management">Payroll Management</a></li>
+            </ul>
+          </details>
+        </li>
+        <li class="mobile-menu__group">
+          <details>
+            <summary>Resource</summary>
+            <ul>
+              <li><a href="feature.html">Features</a></li>
+              <li><a href="integrations.html">Integrations</a></li>
+              <li><a href="team.html">Our Team</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </details>
+        </li>
         <li><a href="case-study.html">Case Study</a></li>
         <li><a href="pricing.html">Pricing</a></li>
         <li><a href="blogs.html">Blog</a></li>
       </ul>
       <div class="mobile-menu__actions">
         <a href="signin.html" class="btn btn--outline-soft">Start for free</a>
-        <a href="#get-started" class="btn btn--dark">Get Started</a>
+        <a href="pricing.html" class="btn btn--dark">Get Started</a>
       </div>
     </div>
   </header>
@@ -107,6 +150,7 @@
 
 
   <script src="layout.js"></script>
+  <script src="site.js"></script>
   <script src="vendor/gsap/gsap.min.js"></script>
   <script src="vendor/gsap/ScrollTrigger.min.js"></script>
   <script src="motion.js"></script>

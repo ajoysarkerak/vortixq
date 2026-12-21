@@ -8,12 +8,12 @@
     ScrollTrigger.batch(els, { start: 'top 88%', once: true,
       onEnter: b => gsap.to(b, { autoAlpha: 1, x: 0, y: 0, scale: 1, filter: 'blur(0px)', duration: 1.1, ease: 'expo.out', stagger, clearProps: 'all' }) });
   };
-  // Hero: on load
-  gsap.timeline({ delay: 0.15, defaults: { ease: 'expo.out' } })
+  // Hero: on load (only on pages that have the About hero; other pages reuse this file)
+  if (document.querySelector(".about-hero__media")) gsap.timeline({ delay: 0.15, defaults: { ease: 'expo.out' } })
     .from('.about-hero .crumbs', { y: 10, autoAlpha: 0, duration: 0.8 })
     .from('.about-hero__head > *', { y: 28, autoAlpha: 0, filter: 'blur(6px)', duration: 1.1, stagger: 0.1 }, 0.1)
     .from('.about-hero__media', { y: 60, scale: 0.96, autoAlpha: 0, duration: 1.4 }, 0.4);
-  gsap.to('.about-hero__media img', { yPercent: 8, scale: 1.06, ease: 'none',
+  if (document.querySelector('.about-hero__media')) gsap.to('.about-hero__media img', { yPercent: 8, scale: 1.06, ease: 'none',
     scrollTrigger: { trigger: '.about-hero__media', start: 'top 60%', end: 'bottom top', scrub: true } });
 
   reveal('.section-head > *', { y: 24 }, 0.1);
@@ -35,5 +35,5 @@
       onEnter: () => gsap.to(o, { n: end, duration: 1.6, ease: 'power3.out', onUpdate: () => { el.textContent = fmt(o.n); } }) });
   });
   // The circular separators turn slowly
-  gsap.to('.stat__sep img', { rotate: 360, duration: 8, ease: 'none', repeat: -1 });
+  if (document.querySelector('.stat__sep img')) gsap.to('.stat__sep img', { rotate: 360, duration: 8, ease: 'none', repeat: -1 });
 })();

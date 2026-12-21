@@ -11,18 +11,18 @@
 .post:hover .post__img img { transform: scale(1.05); }
 .post__body { flex: 1 1 0; min-width: 0; min-height: 216px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
 .post__text { display: flex; flex-direction: column; gap: 16px; padding-bottom: 10px; border-bottom: 1px solid #e2e8f0; letter-spacing: -0.01em; }
-.post__text h2 { margin: 0; font: 500 24px/normal "Onest", sans-serif; color: #0f172a; }
+.post__text h2 { margin: 0; font: 500 24px/normal var(--font); color: #0f172a; }
 .post__text h2 a { color: inherit; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .4s, color .3s; }
 .post:hover .post__text h2 a { color: var(--purple); background-size: 100% 1px; }
-.post__text p { margin: 0; font: 400 16px/24px "Onest", sans-serif; color: #334155; }
-.post__meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; font: 400 16px "Onest", sans-serif; color: #334155; }
+.post__text p { margin: 0; font: 400 16px/24px var(--font); color: #334155; }
+.post__meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; font: 400 16px var(--font); color: #334155; }
 .post__author, .post__date { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
 .post__date { gap: 10px; }
 .post__author img { border-radius: 50%; }
 .post__author b { font-weight: 400; color: #0f172a; }
 .post__sep { width: 1px; height: 18px; background: #cacfd8; }
 .pager { display: flex; gap: 16px; justify-content: center; }
-.pager > * { width: 48px; height: 48px; border-radius: 99px; border: 1px solid #e4d8fc; display: grid; place-items: center; font: 400 18px/26px "Onest", sans-serif; letter-spacing: -0.01em; color: #0f172a; text-decoration: none; transition: background .3s, color .3s, border-color .3s; }
+.pager > * { width: 48px; height: 48px; border-radius: 99px; border: 1px solid #e4d8fc; display: grid; place-items: center; font: 400 18px/26px var(--font); letter-spacing: -0.01em; color: #0f172a; text-decoration: none; transition: background .3s, color .3s, border-color .3s; }
 .pager a:hover { border-color: var(--purple); color: var(--purple); }
 .pager .is-current { background: var(--purple); border-color: var(--purple); color: #fff; }
 .pager .is-current:hover { color: #fff; }
@@ -31,15 +31,15 @@
 .sd-card--soft { filter: drop-shadow(4px 4px 20px rgba(0,0,0,.02)); }
 .blog-search { display: flex; align-items: center; justify-content: space-between; padding: 0 18px; height: 48px; border-radius: 999px; background: #f8fafc; border: 1px solid #f1f5f9; transition: border-color .3s, box-shadow .3s; }
 .blog-search:focus-within { border-color: var(--purple); box-shadow: 0 0 0 3px rgba(122,60,238,.12); }
-.blog-search input { flex: 1; min-width: 0; border: 0; background: none; outline: none; font: 400 16px "Onest", sans-serif; letter-spacing: -0.01em; color: #0f172a; }
+.blog-search input { flex: 1; min-width: 0; border: 0; background: none; outline: none; font: 400 16px var(--font); letter-spacing: -0.01em; color: #0f172a; }
 .blog-search input::placeholder { color: #64748b; }
 .blog-search button { border: 0; background: none; padding: 0; cursor: pointer; display: grid; }
 .recent { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
-.recent a { display: flex; align-items: center; gap: 12px; border-radius: 8px; text-decoration: none; font: 500 18px/normal "Onest", sans-serif; letter-spacing: -0.01em; color: #334155; transition: color .3s; }
+.recent a { display: flex; align-items: center; gap: 12px; border-radius: 8px; text-decoration: none; font: 500 18px/normal var(--font); letter-spacing: -0.01em; color: #334155; transition: color .3s; }
 .recent a:hover { color: var(--purple); }
 .recent img { width: 114px; height: 76px; flex: none; border-radius: 6px; object-fit: cover; }
 .tag-cloud { display: flex; flex-wrap: wrap; gap: 16px 12px; }
-.tag-cloud a { height: 36px; padding: 0 14px; display: inline-flex; align-items: center; border-radius: 999px; background: #f8fafc; font: 400 16px "Onest", sans-serif; color: #334155; text-decoration: none; transition: background .3s, color .3s; }
+.tag-cloud a { height: 36px; padding: 0 14px; display: inline-flex; align-items: center; border-radius: 999px; background: #f8fafc; font: 400 16px var(--font); color: #334155; text-decoration: none; transition: background .3s, color .3s; }
 .tag-cloud a:hover { background: var(--purple); color: #fff; }
 
 @media (max-width: 960px) {

@@ -2,7 +2,7 @@
    split hero reuses feature.css, FAQ/news reuse about.css. */
 .shero { position: relative; max-width: var(--page-max); margin: 0 auto; padding: 15px var(--gutter) 80px; }
 .shero .crumbs { margin-bottom: 30px; }
-.shero__title { max-width: 595px; margin: 0 auto 40px; text-align: center; font: 600 40px/52px "Onest", sans-serif; letter-spacing: -0.015em; color: var(--headline); }
+.shero__title { max-width: 595px; margin: 0 auto 40px; text-align: center; font: 600 40px/52px var(--font); letter-spacing: -0.015em; color: var(--headline); }
 .shero__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .shero__grid .svc-item--card { width: auto; max-width: none; }
 .shero__grid .svc-item__text { min-height: 48px; }

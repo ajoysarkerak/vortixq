@@ -13,6 +13,7 @@
   if (!window.gsap || !window.ScrollTrigger) { root.classList.remove('motion'); return; }
 
   gsap.registerPlugin(ScrollTrigger);
+  gsap.config({ nullTargetWarn: false }); // shared scripts target sections that only some pages have
   gsap.defaults({ ease: 'expo.out', duration: 1 });
   const $ = (s, c = document) => [...c.querySelectorAll(s)];
 
