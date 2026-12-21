@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Forgot Password – VortixQ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Inter:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="motion.css" />
+  <link rel="stylesheet" href="about.css" />
+  <link rel="stylesheet" href="signin.css" />
+  <link rel="stylesheet" href="login.css" />
+  <link rel="stylesheet" href="auth-flow.css" />
+  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion");</script>
+</head>
+<body>
+  <header class="site-header">
+    <!-- Top promo bar -->
+    <div class="promo">
+      <div class="promo__inner">
+        <span>All plans are</span>
+        <span class="promo__deal">
+          <img src="assets/basket.svg" width="14" height="14" alt="" />
+          <span><strong>60%</strong> <span class="upper">Off</span></span>
+        </span>
+        <span>For a limited time!</span>
+        <a href="#pricing" class="promo__link">Grab Offer</a>
+      </div>
+    </div>
+
+    <!-- Main navigation -->
+    <nav class="nav" aria-label="Main">
+      <div class="nav__left">
+        <a href="index.html" class="logo" aria-label="VortixQ home">
+          <span class="logo__mark">
+            <img class="logo__glyph" src="assets/logomark-wrapper.svg" width="30.7948" height="27.0926" alt="" />
+          </span>
+          <img src="assets/wordmark.svg" width="88.5385" height="18.0617" alt="VortixQ" />
+        </a>
+        <ul class="nav__links">
+          <li><a href="about.html" class="nav__link nav__link--lg" aria-current="page">About Us</a></li>
+          <li>
+            <button class="nav__link nav__link--lg nav__dropdown" onclick="location.href='feature.html'" type="button" aria-expanded="false">
+              Resource
+              <img src="assets/arrow-down.svg" width="20" height="20" alt="" />
+            </button>
+          </li>
+          <li><a href="case-study.html" class="nav__link">Case Study</a></li>
+          <li><a href="pricing.html" class="nav__link">Pricing</a></li>
+          <li><a href="blogs.html" class="nav__link">Blog</a></li>
+        </ul>
+      </div>
+      <div class="nav__actions">
+        <a href="signin.html" class="btn btn--outline-soft">Start for free</a>
+        <a href="#get-started" class="btn btn--dark">Get Started</a>
+      </div>
+      <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul class="mobile-menu__links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="feature.html">Features</a></li>
+        <li><a href="case-study.html">Case Study</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="blogs.html">Blog</a></li>
+      </ul>
+      <div class="mobile-menu__actions">
+        <a href="signin.html" class="btn btn--outline-soft">Start for free</a>
+        <a href="#get-started" class="btn btn--dark">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="about signin-page auth-forgot">
+    <div class="about-hero__bg pr-bg" aria-hidden="true"></div>
+    <section class="signin" aria-labelledby="signin-title">
+      <div class="signin__card">
+        <div class="signin__head">
+          <h1 id="signin-title">Forgot your Password</h1>
+          <p class="signin__sub">No worries — just provide your email to reset your password.</p>
+        </div>
+        <form class="signin__form fp__form" novalidate>
+          <div class="fp__email">
+            <label class="signin__field" for="fp-email">
+              <span>Email address</span>
+              <span class="signin__input"><img src="assets/signin/mail.svg" width="20" height="20" alt="" /><input id="fp-email" name="email" type="email" autocomplete="email" placeholder="jonsonroy@gmail.com" required /></span>
+            </label>
+            <button type="button" class="fp__send">Send</button>
+          </div>
+          <fieldset class="fp__code">
+            <legend>Verification Code</legend>
+            <div class="fp__boxes"><input type="text" inputmode="numeric" maxlength="1" autocomplete="one-time-code" aria-label="Digit 1" placeholder="_" /><input type="text" inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 2" placeholder="_" /><input type="text" inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 3" placeholder="_" /><input type="text" inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 4" placeholder="_" /><input type="text" inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 5" placeholder="_" /><input type="text" inputmode="numeric" maxlength="1" autocomplete="off" aria-label="Digit 6" placeholder="_" /></div>
+            <p class="fp__resend">Didn’t get the code? <span class="fp__timer">(Resend in <b>30s</b>)</span><button type="button" class="fp__again" hidden>Resend code</button></p>
+          </fieldset>
+          <button type="submit" class="signin__continue">Sign In</button>
+          <p class="signin__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+
+  <script src="layout.js"></script>
+  <script src="vendor/gsap/gsap.min.js"></script>
+  <script src="vendor/gsap/ScrollTrigger.min.js"></script>
+  <script src="motion.js"></script>
+  <script src="about.js"></script>
+  <script src="auth-flow.js"></script>
+</body>
+</html>

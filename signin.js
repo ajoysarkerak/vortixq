@@ -5,7 +5,8 @@
     e.preventDefault();
     const ok = input.value.trim() && input.checkValidity();
     box.classList.toggle('is-invalid', !ok);
-    status.textContent = ok ? `We've sent a sign-in link to ${input.value.trim()}.` : 'Please enter a valid email address.';
+    if (ok) { sessionStorage.setItem('vq-register-email', input.value.trim()); location.href = 'login.html'; return; }
+    status.textContent = 'Please enter a valid email address.';
     if (!ok) input.focus();
   });
   input.addEventListener('input', () => box.classList.remove('is-invalid'));

@@ -1,0 +1,19 @@
+/* Welcome Back sign-in page (Figma node 4003:8024); card styles come from signin.css */
+.signin-page .signin { padding-top: 99px; padding-bottom: 109px; }
+.signin__head h1 { color: #101010; }
+.signin__sub { font-size: 18px !important; line-height: normal !important; }
+.login__fields { display: flex; flex-direction: column; gap: 12px; }
+.login__fields .signin__field > label { color: #434343; }
+.signin__input input[type="password"]::placeholder { font-family: "DM Sans", "Onest", sans-serif; letter-spacing: -0.005em; }
+.login__eye { width: 20px; height: 20px; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; opacity: .85; transition: opacity .2s; }
+.login__eye:hover { opacity: 1; }
+.login__row { display: flex; align-items: center; justify-content: space-between; margin-top: 0; font: 400 16px "Onest", sans-serif; letter-spacing: -0.01em; color: #434343; }
+.login__remember { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+.login__remember input { position: absolute; opacity: 0; pointer-events: none; }
+.login__box { position: relative; width: 16px; height: 16px; display: grid; place-items: center; }
+.login__box::after { content: ""; position: absolute; inset: 2px; border-radius: 3px; background: #330191 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2l2.3 2.3 4.7-5' fill='none' stroke='white' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/10px no-repeat; transform: scale(0); transition: transform .2s cubic-bezier(.16,1,.3,1); }
+.login__remember input:checked + .login__box::after { transform: scale(1); }
+.login__remember input:focus-visible + .login__box { outline: 2px solid #7a3cee; outline-offset: 2px; border-radius: 3px; }
+.login__forgot { color: #434343; text-decoration: underline; }
+.login__forgot:hover { color: var(--purple); }
+@media (max-width: 700px) { .signin-page .signin { padding-top: 48px; } .signin__sub { font-size: 16px !important; } }
