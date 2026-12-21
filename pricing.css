@@ -1,6 +1,5 @@
 /* Pricing page (Figma node 182:1670): hero pricing, logos, testimonials and FAQ reuse home/about styles */
 .pricing-page { position: relative; }
-.pr-crumbs { position: relative; max-width: var(--page-max); margin: 0 auto; padding: 24px var(--gutter) 0; }
 .pricing-page .pricing { position: relative; background: transparent; padding-top: 24px; }
 .pricing-page .logos { margin-top: 0; }
 

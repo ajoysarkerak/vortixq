@@ -16,7 +16,6 @@
 }
 .crumbs { display: flex; align-items: center; gap: 2px; font: 400 18px/26px var(--font); letter-spacing: -0.01em; color: var(--paragraph); }
 .crumbs a { color: var(--paragraph); text-decoration: none; }
-.crumbs a:hover { color: var(--purple); }
 .crumbs img { margin-top: 2px; }
 .crumbs [aria-current] { color: var(--headline); font-weight: 500; }
 

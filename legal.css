@@ -1,6 +1,5 @@
 /* Terms and Privacy pages */
 .legal-page { position: relative; }
-.pr-crumbs { position: relative; max-width: var(--page-max); margin: 0 auto; padding: 24px var(--gutter) 0; }
 .legal { position: relative; max-width: var(--page-max); margin: 0 auto; padding: 48px var(--gutter) 100px; }
 .legal__head { max-width: 760px; margin-bottom: 48px; }
 .legal__head h1 { margin: 0 0 16px; font: 600 48px/1.15 var(--font); letter-spacing: -0.02em; color: #0f172a; }

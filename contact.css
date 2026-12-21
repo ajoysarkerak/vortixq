@@ -1,6 +1,5 @@
 /* Contact Us page (Figma node 185:1924) */
 .contact-page { position: relative; }
-.pr-crumbs { position: relative; max-width: var(--page-max); margin: 0 auto; padding: 24px var(--gutter) 0; }
 .contact { position: relative; max-width: var(--page-max); margin: 0 auto; padding: 59px var(--gutter) 0; }
 .contact__card { display: flex; gap: 40px; align-items: center; justify-content: center; padding: 60px 40px; background: #fff; border-radius: 32px; filter: drop-shadow(4px 4px 18px rgba(0,0,0,.06)); }
 .contact__intro { width: 520px; flex-shrink: 0; display: flex; flex-direction: column; }

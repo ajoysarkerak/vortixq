@@ -1312,3 +1312,6 @@ html { scroll-behavior: smooth; }
 
 /* The arrow asset is drawn pointing up; Figma rotates it 90deg for breadcrumbs */
 .crumbs img { transform: rotate(90deg); }
+
+/* Breadcrumb row used above full-width page heroes (Pricing, Contact, legal pages) */
+.pr-crumbs { position: relative; max-width: var(--page-max); margin: 0 auto; padding: 24px var(--gutter) 0; }
