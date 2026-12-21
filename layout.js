@@ -38,7 +38,7 @@
         // Full-bleed band: never narrower than needed to keep the dashboard
         // (690px wide, centred at x=963) filling ~92% of a small screen.
         const W = box.clientWidth;
-        const s = W >= w ? 1 : Math.min(1, Math.max(W / w, (W * 0.92) / 690));
+        const s = W >= w ? W / w : Math.min(1, Math.max(W / w, (W * 0.92) / 690)); // fills wide screens too
         let x = (W - w * s) / 2;
         if (w * s > W) x = Math.min(0, Math.max(W - w * s, W / 2 - 963 * s));
         el.style.scale = s;
@@ -60,7 +60,15 @@
   fit();
   document.fonts?.ready.then(fit);
 
+  // ---- Logo marquee: duplicate the set so it can loop seamlessly ----
+  const track = document.querySelector(".logos__track");
+  if (track) {
+    const set = [...track.children];
+    for (let k = 0; k < 2; k++) set.forEach(c => { const d = c.cloneNode(true); d.setAttribute("aria-hidden", "true"); track.appendChild(d); });
+  }
+
   // ---- Mobile menu ----
+
   const toggle = document.querySelector('.nav__toggle');
   const menu = document.getElementById('mobile-menu');
   const setOpen = open => {

@@ -31,7 +31,7 @@
       { rotate: 0, scale: 1, autoAlpha: 1, duration: 1.2 }, 0.7)
     .from('.showcase__photo--main', { autoAlpha: 0, duration: 1.6 }, 0.3)
     .from('.showcase__screen', { y: 80, scale: 0.96, autoAlpha: 0, duration: 1.4 }, 0.55)
-    .from('.logos__cell', { y: 12, autoAlpha: 0, stagger: 0.06, duration: 0.8 }, 0.8)
+    .from('.logos', { autoAlpha: 0, duration: 1 }, 0.8)
     .add(() => gsap.to('.hero__asterisk', { rotate: 360, duration: 24, ease: 'none', repeat: -1 }));
 
   // ---------- 2. Scroll reveals ----------

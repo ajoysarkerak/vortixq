@@ -1164,3 +1164,18 @@ img { max-width: none; }
   .footer__col { width: auto; }
   .footer__legal { flex-wrap: wrap; justify-content: center; }
 }
+
+/* ---------- Wide screens & logo marquee ---------- */
+/* Header rows and the logo strip run edge to edge; content stays on the 1440 grid */
+.nav, .logos { max-width: none; }
+.nav { padding-inline: max(var(--gutter), calc((100% - var(--page-max)) / 2 + var(--gutter))); }
+
+.logos { overflow: hidden; border-top: 1px solid var(--slate-200); border-bottom: 1px solid var(--slate-200); height: 72px;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+          mask: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.logos__track { display: flex; width: max-content; animation: logos-marquee 30s linear infinite; }
+.logos:hover .logos__track { animation-play-state: paused; }
+.logos .logos__cell { flex: 0 0 auto; width: 260px; border-top: 0; border-left: 0; }
+@keyframes logos-marquee { to { transform: translateX(-33.3333%); } }
+@media (max-width: 600px) { .logos .logos__cell { width: 200px; } .logos__track { animation-duration: 22s; } }
+@media (prefers-reduced-motion: reduce) { .logos__track { animation-duration: 90s; } }
