@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Features – VortixQ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Inter:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="motion.css" />
+  <link rel="stylesheet" href="about.css" />
+  <link rel="stylesheet" href="feature.css" />
+  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion");</script>
+</head>
+<body>
+  <header class="site-header">
+    <!-- Top promo bar -->
+    <div class="promo">
+      <div class="promo__inner">
+        <span>All plans are</span>
+        <span class="promo__deal">
+          <img src="assets/basket.svg" width="14" height="14" alt="" />
+          <span><strong>60%</strong> <span class="upper">Off</span></span>
+        </span>
+        <span>For a limited time!</span>
+        <a href="#pricing" class="promo__link">Grab Offer</a>
+      </div>
+    </div>
+
+    <!-- Main navigation -->
+    <nav class="nav" aria-label="Main">
+      <div class="nav__left">
+        <a href="index.html" class="logo" aria-label="VortixQ home">
+          <span class="logo__mark">
+            <img class="logo__glyph" src="assets/logomark-wrapper.svg" width="30.7948" height="27.0926" alt="" />
+          </span>
+          <img src="assets/wordmark.svg" width="88.5385" height="18.0617" alt="VortixQ" />
+        </a>
+        <ul class="nav__links">
+          <li><a href="about.html" class="nav__link nav__link--lg">About Us</a></li>
+          <li>
+            <button class="nav__link nav__link--lg nav__dropdown" onclick="location.href='feature.html'" type="button" aria-expanded="false">
+              Resource
+              <img src="assets/arrow-down.svg" width="20" height="20" alt="" />
+            </button>
+          </li>
+          <li><a href="#case-study" class="nav__link">Case Study</a></li>
+          <li><a href="#pricing" class="nav__link">Pricing</a></li>
+          <li><a href="#blog" class="nav__link">Blog</a></li>
+        </ul>
+      </div>
+      <div class="nav__actions">
+        <a href="#signup" class="btn btn--outline-soft">Start for free</a>
+        <a href="#get-started" class="btn btn--dark">Get Started</a>
+      </div>
+      <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul class="mobile-menu__links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="feature.html">Features</a></li>
+        <li><a href="#case-study">Case Study</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#blog">Blog</a></li>
+      </ul>
+      <div class="mobile-menu__actions">
+        <a href="#signup" class="btn btn--outline-soft">Start for free</a>
+        <a href="#get-started" class="btn btn--dark">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="about feature-page">
+    <section class="fhero">
+      <div class="about-hero__bg" aria-hidden="true"></div>
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <img src="assets/arrow-right.svg" width="24" height="24" alt="" />
+        <span aria-current="page">Feature</span>
+      </nav>
+      <div class="fhero__row">
+        <div class="fhero__copy">
+          <h1 class="fhero__title">A Suite of Products for<br />all Practice areas</h1>
+          <p class="fhero__lead">Stacker makes it easy to build customer portals, CRMs, internal tools, and other business applications for your team. In minutes, not months.</p>
+          <div class="fhero__ctas">
+            <a href="#get-started" class="fhero__btn fhero__btn--dark">Get Started Free</a>
+            <a href="#features" class="fhero__btn fhero__btn--soft">Learn more</a>
+          </div>
+        </div>
+        <div class="fhero__art">
+          <div class="fhero__img"><img src="assets/feature/hero.jpg" alt="Smiling man working on a laptop in a yellow armchair" /></div>
+          <div class="fhero__card">
+            <div class="fhero__card-inner">
+              <div class="fhero__stat">
+                <span class="fhero__stat-label">Total Download</span>
+                <strong class="fhero__stat-num">1.2m</strong>
+              </div>
+              <div class="fhero__stat-side">
+                <span class="fhero__dl"><img src="assets/feature/download.svg" width="18" height="18" alt="" /></span>
+                <span class="fhero__dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="fhero__how">
+            <span class="fhero__play"><img src="assets/feature/play.svg" width="18" height="18" alt="" /></span>
+            How its work
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="features__content">
+        <div class="features__intro">
+          <h2 class="features__title">The app Software for<br />Every use Case</h2>
+          <p class="features__lead">Incredibly Artificial Intelligent flexible, finance Qaxtix</p>
+        </div>
+
+        <ul class="feature-list">
+          <li class="feature">
+            <div class="feature__body">
+              <img src="assets/icon-ai-sparkles.svg" width="32" height="32" alt="" />
+              <h3 class="feature__title">
+                Analyze with AI
+                <span class="badge">Beta</span>
+              </h3>
+              <p class="feature__text">Accelerate workflows, drill into variance, and deeply understand your business.</p>
+            </div>
+            <a href="#get-started" class="feature__link">
+              Get Started
+              <img class="feature__arrow" src="assets/arrow-right.svg" width="24" height="24" alt="" />
+            </a>
+          </li>
+          <li class="feature">
+            <div class="feature__body">
+              <img src="assets/icon-ai-sparkles.svg" width="32" height="32" alt="" />
+              <h3 class="feature__title">Shape Data to your Business logic</h3>
+              <p class="feature__text">Create flexible, structured models built to scale. Define custom inputs, tie in dimensions, and reuse across plans.</p>
+            </div>
+          </li>
+          <li class="feature">
+            <div class="feature__body">
+              <img src="assets/icon-scenarios.svg" width="32" height="32" alt="" />
+              <h3 class="feature__title">Answer Every “What-if?”</h3>
+              <p class="feature__text">Build and compare multiple scenarios, tweak assumptions, and see the impact—without ever duplicating a model.</p>
+            </div>
+          </li>
+          <li class="feature">
+            <div class="feature__body">
+              <img src="assets/icon-pressure-test.svg" width="32" height="32" alt="" />
+              <h3 class="feature__title">Pressure Test every Plan</h3>
+              <p class="feature__text">Build and compare multiple scenarios, tweak assumptions, and see the impact—without ever duplicating a model.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="features__visual">
+        <div class="features__pattern" aria-hidden="true">
+          <img src="assets/feature-pattern.svg" width="728.302" height="714.189" alt="" />
+        </div>
+        <div class="features__stripes" aria-hidden="true"></div>
+        <div class="features__screen">
+          <img class="feature-shot is-active" src="assets/feature-dashboard.png" alt="Crypto portfolio dashboard with asset details, market table and swap panel" />
+          <img class="feature-shot feature-shot--alt" src="assets/service/analytics.png" alt="Data model with structured inputs" />
+          <img class="feature-shot feature-shot--alt" src="assets/service/flow.png" alt="Scenario comparison flow" />
+          <img class="feature-shot feature-shot--alt" src="assets/service/knowledge.png" alt="Plan pressure-test report" />
+        </div>
+      </div>
+    </section>
+
+    <section class="funfact" aria-labelledby="funfact-title">
+      <div class="funfact__inner">
+        <div class="funfact__head">
+          <h2 id="funfact-title" class="funfact__title">Dedicated SaaS Experts<br />with Deep Industry insight.</h2>
+          <p class="funfact__lead">Our dedicated SaaS experts leverage deep industry insight to design scalable, high-performing solutions that help businesses streamline operations and accelerate growth.</p>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <img class="stat__icon" src="assets/about/icon-customers.svg" width="40" height="40" alt="" />
+            <strong class="stat__num">15,000+</strong>
+            <span class="stat__label">Customers</span>
+          </div>
+          <span class="stat__sep" aria-hidden="true"><img src="assets/about/repeat-circle.svg" width="24" height="24" alt="" /></span>
+          <div class="stat">
+            <img class="stat__icon" src="assets/about/icon-interactions.svg" width="40" height="40" alt="" />
+            <strong class="stat__num">8000+</strong>
+            <span class="stat__label">Interactions</span>
+          </div>
+          <span class="stat__sep" aria-hidden="true"><img src="assets/about/repeat-circle.svg" width="24" height="24" alt="" /></span>
+          <div class="stat">
+            <span class="stat__icon stat__icon--x"><img src="assets/about/icon-x.svg" width="19.53" height="22.94" alt="" /></span>
+            <strong class="stat__num">30000+</strong>
+            <span class="stat__label">Hour Save</span>
+          </div>
+          <span class="stat__sep" aria-hidden="true"><img src="assets/about/repeat-circle.svg" width="24" height="24" alt="" /></span>
+          <div class="stat">
+            <span class="stat__icon stat__icon--x"><img src="assets/about/icon-x.svg" width="19.53" height="22.94" alt="" /></span>
+            <strong class="stat__num">99.5%</strong>
+            <span class="stat__label">Total engagement</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials" aria-labelledby="testimonials-title">
+      <div class="testimonials__frame">
+        <h2 id="testimonials-title" class="testimonials__title">Trusted by Top Performers</h2>
+        <div class="carousel" data-carousel>
+          <div class="carousel__track" data-track>
+                      </div>
+          <div class="carousel__dots" role="tablist" aria-label="Choose testimonial" data-dots></div>
+        </div>
+      </div>
+    </section>
+    <section class="news" aria-labelledby="news-title">
+      <div class="news__head">
+        <h2 id="news-title" class="news__title">Your Insight news Runway</h2>
+        <a href="#" class="news__more">See More</a>
+      </div>
+      <div class="news__grid">
+          <article class="news-card">
+            <div class="news-card__img"><img src="assets/about/news-1.jpg" alt="" loading="lazy" /></div>
+            <h3 class="news-card__title">Sending International wires though Paument</h3>
+            <a href="#" class="news-card__btn">Read the Story</a>
+          </article>
+          <article class="news-card">
+            <div class="news-card__img"><img src="assets/about/news-2.jpg" alt="" loading="lazy" /></div>
+            <h3 class="news-card__title">Sending International wires though Paument</h3>
+            <a href="#" class="news-card__btn">Read the Story</a>
+          </article>
+          <article class="news-card">
+            <div class="news-card__img"><img src="assets/about/news-3.jpg" alt="" loading="lazy" /></div>
+            <h3 class="news-card__title">Sending International wires though Paument</h3>
+            <a href="#" class="news-card__btn">Read the Story</a>
+          </article>
+      </div>
+    </section>
+
+    <section class="cta-banner-wrap" aria-labelledby="cta-title">
+      <div class="cta-banner">
+        <div class="cta-banner__text">
+          <div class="cta-banner__copy">
+            <h2 id="cta-title" class="cta-banner__title">Empowering the Future with AI-Driven SaaS</h2>
+            <p class="cta-banner__lead">Unlock smarter workflows, seamless integrations, and next-level growth with our AI-powered software solutions.</p>
+          </div>
+          <a href="#integrations" class="btn btn--dark cta-banner__btn">See all Integrations</a>
+        </div>
+        <button type="button" class="cta-video" aria-label="Play product video">
+          <img class="cta-video__poster" src="assets/cta/video-poster.png" alt="" />
+          <span class="cta-video__tint" aria-hidden="true"></span>
+          <span class="cta-video__play" aria-hidden="true"><img src="assets/cta/play.svg" width="14" height="16.3333" alt="" /></span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__main">
+          <nav class="footer__cols" aria-label="Footer">
+            <div class="footer__col">
+              <h2 class="footer__heading">Quick Links</h2>
+              <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="#blog">Blogs</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="feature.html">Overview</a></li>
+              </ul>
+            </div>
+            <div class="footer__col">
+              <h2 class="footer__heading">Resources</h2>
+              <ul>
+                <li><a href="#blog">All Blogs</a></li>
+                <li><a href="#">Community</a></li>
+                <li><a href="#">Documentation</a></li>
+                <li><a href="#case-study">Case Study</a><span class="footer__tag">Update</span></li>
+                <li><a href="#">Support &amp; Helps</a></li>
+              </ul>
+            </div>
+            <div class="footer__col">
+              <h2 class="footer__heading">Features</h2>
+              <ul>
+                <li><a href="#">Collaboration</a></li>
+                <li><a href="#integrations-title">Integration</a><span class="footer__tag">New</span></li>
+                <li><a href="#">Insights News</a></li>
+                <li><a href="#features">Analyze with AI</a></li>
+                <li><a href="#">AI Business Logic</a></li>
+              </ul>
+            </div>
+            <div class="footer__col">
+              <h2 class="footer__heading">Services</h2>
+              <ul>
+                <li><a href="#">AI Automation</a></li>
+                <li><a href="#">Data Analytics</a><span class="footer__tag">New</span></li>
+                <li><a href="#">Payroll Management</a></li>
+                <li><a href="#">Recruiting Systems</a></li>
+                <li><a href="#">Lead Management</a></li>
+              </ul>
+            </div>
+          </nav>
+          <img class="footer__wordmark" src="assets/footer/wordmark.svg" width="786.508" height="120.641" alt="VortixQ" />
+        </div>
+
+        <div class="footer__side">
+          <div class="footer__col">
+            <h2 class="footer__heading">Company</h2>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="#">Newsroom</a></li>
+              <li><a href="#">Partners</a><span class="footer__tag">New</span></li>
+              <li><a href="#contact">Contact US</a></li>
+            </ul>
+          </div>
+          <div class="footer__connect">
+            <form class="footer__form" onsubmit="event.preventDefault(); this.querySelector('button').textContent = 'Subscribed ✓';">
+              <label class="sr-only" for="footer-email">Email address</label>
+              <input id="footer-email" class="footer__input" type="email" placeholder="Enter email" required />
+              <button type="submit" class="footer__subscribe">Subscribe</button>
+            </form>
+            <ul class="footer__social">
+              <li><a href="#" aria-label="Facebook"><img src="assets/footer/facebook.svg" width="16.6667" height="16.6667" alt="" /></a></li>
+              <li><a href="#" aria-label="Instagram"><img src="assets/footer/instagram.svg" width="16.666" height="16.666" alt="" /></a></li>
+              <li><a href="#" aria-label="TikTok"><img src="assets/footer/tiktok.svg" width="13.3333" height="15" alt="" /></a></li>
+              <li><a href="#" aria-label="YouTube"><img src="assets/footer/youtube.svg" width="18.1006" height="15" alt="" /></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>©2025 – VortixQ All Rights Reserved.</p>
+        <ul class="footer__legal">
+          <li><a href="#">Term and Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // FAQ accordion: one answer open at a time
+    document.querySelectorAll('.faq-item__q').forEach(btn => btn.addEventListener('click', () => {
+      const item = btn.parentElement, open = !item.classList.contains('is-open');
+      document.querySelectorAll('.faq-item').forEach(i => { i.classList.remove('is-open'); i.firstElementChild.setAttribute('aria-expanded', 'false'); });
+      if (open) { item.classList.add('is-open'); btn.setAttribute('aria-expanded', 'true'); }
+    }));
+  </script>
+  <script>
+    // Testimonial carousel: 3 stories from the design, shown twice to fill the 6 dots.
+    (() => {
+      const stories = [
+        { bg: '#f5f5ff', photo: 'assets/testimonials/avatar.jpg', badge: '<span class="tm-badge" style="background:#7a3cee"><img src="assets/testimonials/logo-purple.svg" width="17" height="17" alt=""></span>',
+          company: '@Soflan', stat: '2,000', statText: 'Huge saved 2,000 hours by inefficient.' },
+        { bg: '#fceff1', photo: 'assets/testimonials/avatar.jpg', badge: '<span class="tm-badge" style="background:#e20714"><img src="assets/testimonials/logo-red.svg" width="22.118" height="17.252" alt=""></span>',
+          company: '@NextGen', stat: '35%', statText: 'NextGen Increased Sales by 20%' },
+        { bg: '#f8fbe7', photo: 'assets/persona-ceo.jpg', badge: '<span class="tm-badge tm-badge--img"><img src="assets/testimonials/badge-yellow.svg" width="49.871" height="49.7496" alt=""></span>',
+          company: '@Demo.com', stat: '100%', statText: 'Bost Review participation<br>on Review business', nowrap: true },
+      ];
+      const slides = [...stories, ...stories];
+      const track = document.querySelector('[data-track]');
+      const dots = document.querySelector('[data-dots]');
+
+      track.innerHTML = slides.map((s, i) => `
+        <article class="tm-card" style="background:${s.bg}" aria-roledescription="slide" aria-label="${i + 1} of ${slides.length}">
+          <div class="tm-card__person">
+            <div class="tm-avatar">
+              <span class="tm-photo"><img src="${s.photo}" alt="Cody Lee"></span>
+              ${s.badge}
+            </div>
+            <div class="tm-card__who">
+              <h3>Cody Lee</h3>
+              <p>Chief People Officer <span>${s.company}</span></p>
+            </div>
+          </div>
+          <div class="tm-card__body">
+            <blockquote>I underestimated just how valuable our investment in would prove to be...as a small business we’ve set a gold standard</blockquote>
+            <span class="tm-card__rule" aria-hidden="true"></span>
+            <div class="tm-card__stat"><strong>${s.stat}</strong><span${s.nowrap ? ' class="nowrap"' : ''}>${s.statText}</span></div>
+          </div>
+        </article>`).join('');
+
+      dots.innerHTML = slides.map((_, i) =>
+        `<button type="button" class="carousel__dot" role="tab" aria-label="Testimonial ${i + 1}"></button>`).join('');
+
+      const cards = [...track.children];
+      const dotEls = [...dots.children];
+      let current = 1;   // design shows the second dot active
+      let timer;
+
+      function go(i) {
+        current = (i + slides.length) % slides.length;
+        const frame = track.parentElement.getBoundingClientRect().width;
+        const card = cards[current];
+        track.style.transform = `translateX(${frame / 2 - (card.offsetLeft + card.offsetWidth / 2)}px)`;
+        cards.forEach((c, n) => c.classList.toggle('is-active', n === current));
+        dotEls.forEach((d, n) => { d.setAttribute('aria-selected', n === current); });
+      }
+      const restart = () => { clearInterval(timer); timer = setInterval(() => go(current + 1), 5000); };
+
+      dotEls.forEach((d, n) => d.addEventListener('click', () => { go(n); restart(); }));
+      cards.forEach((c, n) => c.addEventListener('click', () => { go(n); restart(); }));
+      dots.addEventListener('keydown', e => {
+        if (e.key === 'ArrowRight') { go(current + 1); dotEls[current].focus(); restart(); }
+        if (e.key === 'ArrowLeft')  { go(current - 1); dotEls[current].focus(); restart(); }
+      });
+      addEventListener('resize', () => go(current));
+      go(current);
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) restart();
+    })();
+  </script>
+  <script src="layout.js"></script>
+  <script src="vendor/gsap/gsap.min.js"></script>
+  <script src="vendor/gsap/ScrollTrigger.min.js"></script>
+  <script src="motion.js"></script>
+  <script src="about.js"></script>
+  <script src="feature.js"></script>
+</body>
+</html>
