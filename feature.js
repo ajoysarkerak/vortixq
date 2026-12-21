@@ -13,6 +13,6 @@
   gsap.to('.fhero__img img', { yPercent: 6, scale: 1.05, ease: 'none',
     scrollTrigger: { trigger: '.fhero', start: 'top top', end: 'bottom top', scrub: true } });
   // count the 1.2m up
-  const n = document.querySelector('.fhero__stat-num'), o = { v: 0 };
+  const n = document.querySelector('.fhero__stat-num'), o = { v: 0 }; if (!n) return;
   gsap.to(o, { v: 1.2, duration: 1.6, delay: 0.9, ease: 'power3.out', onUpdate: () => { n.textContent = o.v.toFixed(1) + 'm'; } });
 })();
