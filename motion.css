@@ -9,58 +9,12 @@
   --reveal-dur: .9s;
 }
 
-/* ---------- Scroll reveal ---------- */
-.motion [data-reveal] {
-  opacity: 0;
-  transform: translateY(24px);
-  transition:
-    opacity var(--reveal-dur) var(--ease-out),
-    transform var(--reveal-dur) var(--ease-out),
-    filter var(--reveal-dur) var(--ease-out);
-  transition-delay: calc(var(--i, 0) * 80ms);
-}
-.motion [data-reveal="fade"]  { transform: none; }
-.motion [data-reveal="scale"] { transform: translateY(32px) scale(.96); }
-.motion [data-reveal="left"]  { transform: translateX(-28px); }
-.motion [data-reveal="right"] { transform: translateX(28px); }
-.motion [data-reveal="pop"]   { transform: scale(.85); }
-.motion [data-reveal="blur"]  { transform: translateY(16px); filter: blur(8px); }
-.motion [data-reveal].is-in   { opacity: 1; transform: none; filter: none; }
-/* once revealed, hover effects should respond instantly */
-.motion [data-reveal].is-in:hover { transition-delay: 0s; }
-
-/* ---------- Hero entrance (on load) ---------- */
-.motion .site-header .promo { animation: drop-in .7s var(--ease-out) both; }
-.motion .site-header .nav   { animation: drop-in .7s .08s var(--ease-out) both; }
-@keyframes drop-in { from { opacity: 0; transform: translateY(-12px); } }
-
-/* Headline words rise in one after another */
-.motion .hero__title .word {
-  display: inline-block;
-  opacity: 0;
-  transform: translateY(.45em);
-  filter: blur(6px);
-  animation: word-in .9s var(--ease-out) forwards;
-  animation-delay: calc(.25s + var(--w) * 55ms);
-}
-@keyframes word-in { to { opacity: 1; transform: none; filter: none; } }
-
-/* Asterisk spins in, then slowly turns forever */
-.motion .hero__asterisk {
-  animation:
-    asterisk-in 1.1s .7s var(--ease-out) both,
-    asterisk-turn 24s 1.8s linear infinite;
-}
-@keyframes asterisk-in { from { opacity: 0; transform: rotate(-180deg) scale(.3); } }
-@keyframes asterisk-turn { to { transform: rotate(360deg); } }
-
-/* Product screenshot rises out of the purple band */
-.motion .showcase__screen {
-  animation: screen-in 1.3s .55s var(--ease-out) both;
-}
-@keyframes screen-in { from { opacity: 0; transform: translateY(60px) scale(.97); } }
-.motion .showcase__photo--main { animation: band-in 1.6s .3s var(--ease-out) both; }
-@keyframes band-in { from { opacity: 0; } }
+/* ---------- Entrances ----------
+   Driven by GSAP + ScrollTrigger in motion.js. Until GSAP takes over,
+   hide only what it will animate in, so nothing flashes on load. */
+.motion .gs-pre { visibility: hidden; }
+.motion .hero__title .word { display: inline-block; will-change: transform, opacity, filter; }
+.motion .hero__title .word-wrap { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
 
 /* ---------- Ambient touches ---------- */
 
@@ -83,7 +37,7 @@
 @keyframes stripes-drift { to { background-position: 42.2131px 0; } }
 
 /* Integration logos bob gently, out of phase */
-.motion .integrations .t--logo.is-in { animation: bob 6s ease-in-out infinite; animation-delay: calc(var(--i, 0) * -0.7s); }
+.motion .integrations .t--logo.gs-done { animation: bob 6s ease-in-out infinite; animation-delay: calc(var(--i, 0) * -0.7s); }
 @keyframes bob { 50% { translate: 0 -5px; } }
 
 /* Play button pulses */
@@ -127,3 +81,7 @@
   transition: transform .35s var(--ease-out);
 }
 .nav__link:hover::after { transform: scaleX(1); }
+
+/* Things the on-load timeline brings in: hidden until GSAP starts it */
+.motion .hero__title, .motion .hero__asterisk, .motion .hero__aside > *,
+.motion .showcase__screen { visibility: hidden; }

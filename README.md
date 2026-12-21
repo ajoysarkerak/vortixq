@@ -9,7 +9,8 @@ scroll and entrance animations.
 
 - `index.html` – page markup (plus small scripts for the testimonial carousel and billing toggle)
 - `styles.css` – layout and design tokens taken from the Figma styles
-- `motion.css` / `motion.js` – animation layer; switched off for visitors who prefer reduced motion
+- `layout.js` – responsive scaling of fixed-size artwork + mobile menu
+- `motion.css` / `motion.js` – GSAP + ScrollTrigger animation layer (GSAP bundled in `vendor/gsap/`); switched off for visitors who prefer reduced motion
 - `assets/` – images and icons exported from Figma
 
 ## Run locally
