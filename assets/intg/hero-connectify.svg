@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="280" height="280" viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 2121453082">
+<g id="Rectangle 40306">
+<rect width="280" height="280" fill="url(#paint0_linear_0_4)"/>
+<rect x="0.5" y="0.5" width="279" height="279" stroke="url(#paint1_linear_0_4)"/>
+</g>
+<path id="Vector" d="M140 200C173.137 200 200 173.137 200 140C200 106.863 173.137 80 140 80C106.863 80 80 106.863 80 140C80 173.137 106.863 200 140 200ZM149.261 126.358C154.375 121.243 154.375 112.951 149.261 107.836C144.146 102.721 135.854 102.721 130.739 107.836C125.625 112.951 125.625 121.243 130.739 126.358L140 135.618L149.261 126.358ZM153.642 149.261C158.757 154.376 167.049 154.376 172.164 149.261C177.279 144.146 177.279 135.854 172.164 130.739C167.049 125.625 158.757 125.625 153.642 130.739L144.382 140L153.642 149.261ZM149.261 172.164C154.375 167.049 154.375 158.757 149.261 153.642L140 144.382L130.739 153.642C125.625 158.757 125.625 167.049 130.739 172.164C135.854 177.279 144.146 177.279 149.261 172.164ZM107.836 149.261C102.721 144.146 102.721 135.854 107.836 130.739C112.951 125.625 121.243 125.625 126.358 130.739L135.618 140L126.358 149.261C121.243 154.376 112.951 154.376 107.836 149.261Z" fill-rule="evenodd" clip-rule="evenodd" fill="#7F57F1"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_4" x1="140" y1="0" x2="140" y2="280" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E4D8FC" stop-opacity="0.12"/>
+<stop offset="1" stop-color="#E4D8FC" stop-opacity="0.4"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_4" x1="140" y1="0" x2="140" y2="280" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7A3CEE" stop-opacity="0.08"/>
+<stop offset="1" stop-color="#7A3CEE" stop-opacity="0.2"/>
+</linearGradient>
+</defs>
+</svg>
