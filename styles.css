@@ -262,18 +262,14 @@ ul { list-style: none; margin: 0; padding: 0; }
   top: 96px;
   width: 690px;
   height: 430px;
-  border: 11.822px solid rgba(255, 255, 255, 0.8);
-  border-radius: 9.852px;
-  -webkit-mask: url("assets/dashboard-mask.png") no-repeat -11.822px -12.822px / 713.645px 454.644px;
-          mask: url("assets/dashboard-mask.png") no-repeat -11.822px -12.822px / 713.645px 454.644px;
-  -webkit-mask-clip: no-clip;
-          mask-clip: no-clip;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 30px 60px -20px rgba(20, 0, 70, .45);
 }
 .showcase__screen img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
-  border-radius: 9.852px;
+  object-fit: cover;
 }
 
 /* ---------- Features ---------- */
