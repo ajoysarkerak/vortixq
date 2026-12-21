@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pricing – VortixQ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Inter:wght@400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="motion.css" />
+  <link rel="stylesheet" href="about.css" />
+  <link rel="stylesheet" href="pricing.css" />
+  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion");</script>
+</head>
+<body>
+  <header class="site-header">
+    <!-- Top promo bar -->
+    <div class="promo">
+      <div class="promo__inner">
+        <span>All plans are</span>
+        <span class="promo__deal">
+          <img src="assets/basket.svg" width="14" height="14" alt="" />
+          <span><strong>60%</strong> <span class="upper">Off</span></span>
+        </span>
+        <span>For a limited time!</span>
+        <a href="#pricing" class="promo__link">Grab Offer</a>
+      </div>
+    </div>
+
+    <!-- Main navigation -->
+    <nav class="nav" aria-label="Main">
+      <div class="nav__left">
+        <a href="index.html" class="logo" aria-label="VortixQ home">
+          <span class="logo__mark">
+            <img class="logo__glyph" src="assets/logomark-wrapper.svg" width="30.7948" height="27.0926" alt="" />
+          </span>
+          <img src="assets/wordmark.svg" width="88.5385" height="18.0617" alt="VortixQ" />
+        </a>
+        <ul class="nav__links">
+          <li><a href="about.html" class="nav__link nav__link--lg" aria-current="page">About Us</a></li>
+          <li>
+            <button class="nav__link nav__link--lg nav__dropdown" onclick="location.href='feature.html'" type="button" aria-expanded="false">
+              Resource
+              <img src="assets/arrow-down.svg" width="20" height="20" alt="" />
+            </button>
+          </li>
+          <li><a href="case-study.html" class="nav__link">Case Study</a></li>
+          <li><a href="pricing.html" class="nav__link">Pricing</a></li>
+          <li><a href="blogs.html" class="nav__link">Blog</a></li>
+        </ul>
+      </div>
+      <div class="nav__actions">
+        <a href="#signup" class="btn btn--outline-soft">Start for free</a>
+        <a href="#get-started" class="btn btn--dark">Get Started</a>
+      </div>
+      <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul class="mobile-menu__links">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="feature.html">Features</a></li>
+        <li><a href="case-study.html">Case Study</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="blogs.html">Blog</a></li>
+      </ul>
+      <div class="mobile-menu__actions">
+        <a href="#signup" class="btn btn--outline-soft">Start for free</a>
+        <a href="#get-started" class="btn btn--dark">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="about pricing-page">
+    <div class="about-hero__bg pr-bg" aria-hidden="true"></div>
+    <nav class="crumbs pr-crumbs" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <img src="assets/arrow-right.svg" width="24" height="24" alt="" />
+      <span aria-current="page">Pricing</span>
+    </nav>
+
+    <section class="pricing" aria-labelledby="pricing-title">
+      <div class="pricing__heading">
+        <h1 id="pricing-title" class="pricing__title">One Platform. No Trade-Offs</h1>
+        <p class="pricing__lead">You don't have to choose between best-in-class people programs, a modern HRIS, and powerful AI.</p>
+      </div>
+
+      <div class="billing" role="radiogroup" aria-label="Billing period">
+        <button type="button" class="billing__tab" role="radio" aria-checked="true">Monthly</button>
+        <button type="button" class="billing__tab" role="radio" aria-checked="false">Yearly</button>
+      </div>
+
+      <div class="pricing__grid">
+        <div class="pricing__plans" role="radiogroup" aria-label="Plan">
+          <label class="plan">
+            <input type="radio" name="plan" value="personal" class="plan__input" />
+            <span class="plan__top">
+              <span class="plan__name">for personal</span>
+              <span class="plan__radio" aria-hidden="true">
+                <img class="plan__radio-off" src="assets/pricing/circle-line.svg" width="16" height="16" alt="" />
+                <img class="plan__radio-on" src="assets/pricing/circle-fill.svg" width="16" height="16" alt="" />
+              </span>
+            </span>
+            <span class="plan__price">
+              <span class="plan__amount">$8</span>
+              <span class="plan__caption">
+                <span class="plan__per">/month, billed annually.</span>
+                <span class="plan__trial">
+                  <img class="plan__trial-off" src="assets/pricing/magic-dark.svg" width="20" height="20" alt="" />
+                  <img class="plan__trial-on" src="assets/pricing/magic-purple.svg" width="20" height="20" alt="" />
+                  Free-trial for 7-days
+                </span>
+              </span>
+            </span>
+          </label>
+
+          <label class="plan">
+            <input type="radio" name="plan" value="teams" class="plan__input" checked />
+            <span class="plan__top">
+              <span class="plan__name">for TEAMs</span>
+              <span class="plan__radio" aria-hidden="true">
+                <img class="plan__radio-off" src="assets/pricing/circle-line.svg" width="16" height="16" alt="" />
+                <img class="plan__radio-on" src="assets/pricing/circle-fill.svg" width="16" height="16" alt="" />
+              </span>
+            </span>
+            <span class="plan__price">
+              <span class="plan__amount">$16</span>
+              <span class="plan__caption">
+                <span class="plan__per">/month, billed annually.</span>
+                <span class="plan__trial">
+                  <img class="plan__trial-off" src="assets/pricing/magic-dark.svg" width="20" height="20" alt="" />
+                  <img class="plan__trial-on" src="assets/pricing/magic-purple.svg" width="20" height="20" alt="" />
+                  Free-trial for 7-days
+                </span>
+              </span>
+            </span>
+          </label>
+
+          <div class="plan plan--custom">
+            <div class="plan__custom-top">
+              <span class="plan__crown"><span><img src="assets/pricing/crown.svg" width="32" height="32" alt="" /></span></span>
+              <div class="plan__custom-text">
+                <h3>Available for Custom Pricing</h3>
+                <p><img src="assets/pricing/magic-dark-24.svg" width="24" height="24" alt="" />Perfect for organizations</p>
+              </div>
+            </div>
+            <a href="#contact" class="plan__contact">Contact us</a>
+          </div>
+        </div>
+
+        <div class="plan-features">
+          <ul class="plan-features__list">
+            <li class="plan-features__heading">Everything in Personal +</li>
+            <li><img src="assets/pricing/check.svg" width="24" height="24" alt="" />Lifetime update and improvements</li>
+            <li><img src="assets/pricing/check.svg" width="24" height="24" alt="" />Figma design source file included</li>
+            <li><img src="assets/pricing/check.svg" width="24" height="24" alt="" />W3 standard (AAA) for legibility</li>
+            <li><img src="assets/pricing/check.svg" width="24" height="24" alt="" />Dynamically dark/light themes</li>
+            <li><img src="assets/pricing/check.svg" width="24" height="24" alt="" />Build with Figma variables</li>
+            <li><img src="assets/pricing/check.svg" width="24" height="24" alt="" />Modern minimalism</li>
+          </ul>
+          <div class="plan-features__foot">
+            <p>Pause and cancel at anytime</p>
+            <a href="#get-started" class="plan-features__cta">Get started</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="logos" aria-label="Trusted by">
+      <div class="logos__track">
+      <div class="logos__cell">
+        <div class="company" style="gap: 6.667px">
+          <span class="pixel-mark" aria-hidden="true">
+            <i style="--r:3;--c:3;opacity:1"></i>
+            <i style="--r:4;--c:3;opacity:.6"></i>
+            <i style="--r:4;--c:4;opacity:.32"></i>
+            <i style="--r:4;--c:5;opacity:.07"></i>
+            <i style="--r:4;--c:2;opacity:.32"></i>
+            <i style="--r:4;--c:1;opacity:.07"></i>
+            <i style="--r:5;--c:3;opacity:.32"></i>
+            <i style="--r:5;--c:2;opacity:.07"></i>
+            <i style="--r:5;--c:4;opacity:.07"></i>
+            <i style="--r:6;--c:3;opacity:.07"></i>
+            <i style="--r:3;--c:2;opacity:.6"></i>
+            <i style="--r:3;--c:1;opacity:.32"></i>
+            <i style="--r:3;--c:0;opacity:.07"></i>
+            <i style="--r:3;--c:4;opacity:.6"></i>
+            <i style="--r:3;--c:5;opacity:.32"></i>
+            <i style="--r:3;--c:6;opacity:.07"></i>
+            <i style="--r:2;--c:3;opacity:.6"></i>
+            <i style="--r:2;--c:2;opacity:.32"></i>
+            <i style="--r:1;--c:2;opacity:.07"></i>
+            <i style="--r:2;--c:1;opacity:.07"></i>
+            <i style="--r:2;--c:4;opacity:.32"></i>
+            <i style="--r:1;--c:4;opacity:.07"></i>
+            <i style="--r:2;--c:5;opacity:.07"></i>
+            <i style="--r:1;--c:3;opacity:.32"></i>
+            <i style="--r:0;--c:3;opacity:.07"></i>
+          </span>
+          <img src="assets/pictelai-text.svg" width="90" height="40" alt="PictelAI" />
+        </div>
+      </div>
+      <div class="logos__cell">
+        <div class="company">
+          <img src="assets/radius-mark.svg" width="33.3333" height="40" alt="" />
+          <img src="assets/radius-text.svg" width="68.3333" height="40" alt="Radius" />
+        </div>
+      </div>
+      <div class="logos__cell">
+        <div class="company" style="gap: 6.667px">
+          <img src="assets/coreos-mark.svg" width="35" height="40" alt="" />
+          <img src="assets/coreos-text.svg" width="79.1667" height="40" alt="CoreOS" />
+        </div>
+      </div>
+      <div class="logos__cell">
+        <div class="company">
+          <img src="assets/eightball-mark.svg" width="33.3333" height="40" alt="" />
+          <img src="assets/eightball-text.svg" width="84.1667" height="40" alt="Eightball" />
+        </div>
+      </div>
+      <div class="logos__cell">
+        <div class="company">
+          <img src="assets/45deg-mark.svg" width="20" height="40" alt="" />
+          <img src="assets/45deg-text.svg" width="128.333" height="40" alt="45 Degrees" />
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="cmp" aria-labelledby="cmp-title">
+      <h2 id="cmp-title" class="cmp__title">Compare our Plans</h2>
+      <div class="cmp__scroll">
+      <table class="cmp__table">
+        <thead>
+          <tr>
+            <th class="cmp__billing" scope="col">
+              <p>Billing Frequency</p>
+              <div class="cmp__switch" role="radiogroup" aria-label="Billing frequency">
+                <button type="button" role="radio" aria-checked="false" data-bill="monthly">Billed Monthly</button>
+                <button type="button" role="radio" aria-checked="true" data-bill="annual">Billed Annualy</button>
+              </div>
+            </th>
+            <th colspan="3" scope="colgroup" class="cmp__plans-cell">
+              <div class="cmp__plans">
+              <div class="cmp-plan">
+                <p class="cmp-plan__name">Free</p>
+                <p class="cmp-plan__price"><span data-monthly="$0" data-annual="$0">$0</span></p>
+                <p class="cmp-plan__note" data-monthly="Per User/month, Billed Monthly" data-annual="Per User/month, Billed Annually">Per User/month, Billed Annually</p>
+                <a href="#" class="cmp-plan__btn">Get Started</a>
+              </div>
+              <div class="cmp-plan">
+                <p class="cmp-plan__name">Basic</p>
+                <p class="cmp-plan__price"><span data-monthly="$46" data-annual="$39">$39</span><span class="cmp-plan__tag">-15%</span></p>
+                <p class="cmp-plan__note" data-monthly="Per User/month, Billed Monthly" data-annual="Per User/month, Billed Annually">Per User/month, Billed Annually</p>
+                <a href="#" class="cmp-plan__btn">Get Started</a>
+              </div>
+              <div class="cmp-plan cmp-plan--pro">
+                <p class="cmp-plan__name">Pro</p>
+                <p class="cmp-plan__price"><span data-monthly="$69" data-annual="$59">$59</span><span class="cmp-plan__tag">-15%</span></p>
+                <p class="cmp-plan__note" data-monthly="Per User/month, Billed Monthly" data-annual="Per User/month, Billed Annually">Per User/month, Billed Annually</p>
+                <a href="#" class="cmp-plan__btn">Get Started</a>
+              </div>
+              </div>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="cmp__group"><th colspan="4" scope="rowgroup">Workspace</th></tr>
+          <tr><th scope="row"><span>Number of seats</span></th><td>Up to 3</td><td>Unlimited</td><td>Unlimited</td></tr>
+          <tr><th scope="row"><span>Number of objects</span></th><td>Up to 3</td><td>Up to 8</td><td>Up to 12</td></tr>
+        </tbody>
+        <tbody>
+          <tr class="cmp__group"><th colspan="4" scope="rowgroup">Automations</th></tr>
+          <tr><th scope="row"><span>Number of credits</span><span class="cmp__info" tabindex="0" aria-label="More about number of credits"><img src="assets/pricing/cmp-info.svg" width="24" height="24" alt="" /></span></th><td>200</td><td>2000</td><td>4000</td></tr>
+        </tbody>
+        <tbody>
+          <tr class="cmp__group"><th colspan="4" scope="rowgroup">Email and Calendar</th></tr>
+          <tr><th scope="row"><span>Email and calendar sync</span><span class="cmp__info" tabindex="0" aria-label="More about email and calendar sync"><img src="assets/pricing/cmp-info.svg" width="24" height="24" alt="" /></span></th><td>1 account per user</td><td>2 account per user</td><td>4 account per user</td></tr>
+          <tr><th scope="row"><span>Email sharing</span><span class="cmp__info" tabindex="0" aria-label="More about email sharing"><img src="assets/pricing/cmp-info.svg" width="24" height="24" alt="" /></span></th><td>Individual metadata</td><td>Individual attachments</td><td>Specific contacts</td></tr>
+          <tr><th scope="row"><span>Remove email watermark</span><span class="cmp__info" tabindex="0" aria-label="More about remove email watermark"><img src="assets/pricing/cmp-info.svg" width="24" height="24" alt="" /></span></th><td><img src="assets/pricing/cmp-x.svg" width="24" height="24" alt="Not included" /></td><td><img src="assets/pricing/cmp-check.svg" width="24" height="24" alt="Included" /></td><td><img src="assets/pricing/cmp-check.svg" width="24" height="24" alt="Included" /></td></tr>
+        </tbody>
+        <tbody>
+          <tr class="cmp__group"><th colspan="4" scope="rowgroup">Reporting</th></tr>
+          <tr><th scope="row"><span>Number of reports</span><span class="cmp__info" tabindex="0" aria-label="More about number of reports"><img src="assets/pricing/cmp-info.svg" width="24" height="24" alt="" /></span></th><td>3 reports</td><td>20 reports</td><td>100 reports</td></tr>
+          <tr><th scope="row"><span>Sales Reports</span><span class="cmp__info" tabindex="0" aria-label="More about sales reports"><img src="assets/pricing/cmp-info.svg" width="24" height="24" alt="" /></span></th><td><img src="assets/pricing/cmp-x.svg" width="24" height="24" alt="Not included" /></td><td><img src="assets/pricing/cmp-check.svg" width="24" height="24" alt="Included" /></td><td><img src="assets/pricing/cmp-check.svg" width="24" height="24" alt="Included" /></td></tr>
+          <tr><th scope="row"><span>Activity Reports</span><span class="cmp__info" tabindex="0" aria-label="More about activity reports"><img src="assets/pricing/cmp-info.svg" width="24" height="24" alt="" /></span></th><td><img src="assets/pricing/cmp-x.svg" width="24" height="24" alt="Not included" /></td><td><img src="assets/pricing/cmp-check.svg" width="24" height="24" alt="Included" /></td><td><img src="assets/pricing/cmp-check.svg" width="24" height="24" alt="Included" /></td></tr>
+        </tbody>
+        <tbody>
+          <tr class="cmp__group"><th colspan="4" scope="rowgroup">Support</th></tr>
+          <tr><th scope="row"><span>Help center</span><span class="cmp__info" tabindex="0" aria-label="More about help center"><img src="assets/pricing/cmp-info.svg" width="24" height="24" alt="" /></span></th><td><img src="assets/pricing/cmp-check.svg" width="24" height="24" alt="Included" /></td><td><img src="assets/pricing/cmp-check.svg" width="24" height="24" alt="Included" /></td><td><img src="assets/pricing/cmp-check.svg" width="24" height="24" alt="Included" /></td></tr>
+          <tr><th scope="row"><span>Chat and email support</span><span class="cmp__info" tabindex="0" aria-label="More about chat and email support"><img src="assets/pricing/cmp-info.svg" width="24" height="24" alt="" /></span></th><td><img src="assets/pricing/cmp-check.svg" width="24" height="24" alt="Included" /></td><td><img src="assets/pricing/cmp-check.svg" width="24" height="24" alt="Included" /></td><td><img src="assets/pricing/cmp-check.svg" width="24" height="24" alt="Included" /></td></tr>
+          <tr><th scope="row"><span>Priority support</span><span class="cmp__info" tabindex="0" aria-label="More about priority support"><img src="assets/pricing/cmp-info.svg" width="24" height="24" alt="" /></span></th><td><img src="assets/pricing/cmp-x.svg" width="24" height="24" alt="Not included" /></td><td><img src="assets/pricing/cmp-x.svg" width="24" height="24" alt="Not included" /></td><td><img src="assets/pricing/cmp-check.svg" width="24" height="24" alt="Included" /></td></tr>
+          <tr><th scope="row"><span>Migration assistance</span><span class="cmp__info" tabindex="0" aria-label="More about migration assistance"><img src="assets/pricing/cmp-info.svg" width="24" height="24" alt="" /></span></th><td><img src="assets/pricing/cmp-x.svg" width="24" height="24" alt="Not included" /></td><td>Chat with us</td><td>Chat with us</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+
+    <section class="testimonials" aria-labelledby="testimonials-title">
+      <div class="testimonials__frame">
+        <h2 id="testimonials-title" class="testimonials__title">Trusted by Top Performers</h2>
+        <div class="carousel" data-carousel>
+          <div class="carousel__track" data-track>
+                      </div>
+          <div class="carousel__dots" role="tablist" aria-label="Choose testimonial" data-dots></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-wrap" aria-labelledby="faq-title">
+      <div class="faq">
+        <div class="faq__head">
+          <h2 id="faq-title" class="faq__title">Frequently<br />Asked Question</h2>
+          <div class="faq__intro">
+            <p>As we couldn't find anything on the market that checked those boxes, we decided to build our own recruiting software.Our tool is easy to set up.</p>
+            <a href="#get-started" class="btn btn--primary">Get Started Free</a>
+          </div>
+        </div>
+        <div class="faq__list">
+          <div class="faq-item">
+            <button type="button" class="faq-item__q" aria-expanded="false">
+              <span>What is an Applicant Tracking System</span>
+              <span class="faq-item__icon" aria-hidden="true"><img class="faq-plus" src="assets/about/plus.svg" width="20" height="20" alt="" /><img class="faq-minus" src="assets/about/minus.svg" width="20" height="20" alt="" /></span>
+            </button>
+            <div class="faq-item__a"><p>An applicant tracking system helps you collect, organise and move candidates through your hiring process in one place.</p></div>
+          </div>
+          <div class="faq-item is-open">
+            <button type="button" class="faq-item__q" aria-expanded="true">
+              <span>Can I post jobs to multiple sites?</span>
+              <span class="faq-item__icon" aria-hidden="true"><img class="faq-plus" src="assets/about/plus.svg" width="20" height="20" alt="" /><img class="faq-minus" src="assets/about/minus.svg" width="20" height="20" alt="" /></span>
+            </button>
+            <div class="faq-item__a"><p>Yes. You can publish your job postings to multiple job boards and social platforms with a single click.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-item__q" aria-expanded="false">
+              <span>Can I track candidates through each hiring stage?</span>
+              <span class="faq-item__icon" aria-hidden="true"><img class="faq-plus" src="assets/about/plus.svg" width="20" height="20" alt="" /><img class="faq-minus" src="assets/about/minus.svg" width="20" height="20" alt="" /></span>
+            </button>
+            <div class="faq-item__a"><p>Yes. Every candidate has a timeline, so you always know where they are and what happens next.</p></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-item__q" aria-expanded="false">
+              <span>Can I post jobs to multiple platforms at once?</span>
+              <span class="faq-item__icon" aria-hidden="true"><img class="faq-plus" src="assets/about/plus.svg" width="20" height="20" alt="" /><img class="faq-minus" src="assets/about/minus.svg" width="20" height="20" alt="" /></span>
+            </button>
+            <div class="faq-item__a"><p>Yes. Choose the boards you want, publish once, and we keep every listing in sync.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__main">
+          <nav class="footer__cols" aria-label="Footer">
+            <div class="footer__col">
+              <h2 class="footer__heading">Quick Links</h2>
+              <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="#blog">Blogs</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="feature.html">Overview</a></li>
+              </ul>
+            </div>
+            <div class="footer__col">
+              <h2 class="footer__heading">Resources</h2>
+              <ul>
+                <li><a href="blogs.html">All Blogs</a></li>
+                <li><a href="team.html">Community</a></li>
+                <li><a href="#">Documentation</a></li>
+                <li><a href="case-study.html">Case Study</a><span class="footer__tag">Update</span></li>
+                <li><a href="#">Support &amp; Helps</a></li>
+              </ul>
+            </div>
+            <div class="footer__col">
+              <h2 class="footer__heading"><a href="feature.html">Features</a></h2>
+              <ul>
+                <li><a href="#">Collaboration</a></li>
+                <li><a href="#integrations-title">Integration</a><span class="footer__tag">New</span></li>
+                <li><a href="#">Insights News</a></li>
+                <li><a href="#features">Analyze with AI</a></li>
+                <li><a href="#">AI Business Logic</a></li>
+              </ul>
+            </div>
+            <div class="footer__col">
+              <h2 class="footer__heading"><a href="services.html">Services</a></h2>
+              <ul>
+                <li><a href="#">AI Automation</a></li>
+                <li><a href="#">Data Analytics</a><span class="footer__tag">New</span></li>
+                <li><a href="#">Payroll Management</a></li>
+                <li><a href="#">Recruiting Systems</a></li>
+                <li><a href="#">Lead Management</a></li>
+              </ul>
+            </div>
+          </nav>
+          <img class="footer__wordmark" src="assets/footer/wordmark.svg" width="786.508" height="120.641" alt="VortixQ" />
+        </div>
+
+        <div class="footer__side">
+          <div class="footer__col">
+            <h2 class="footer__heading">Company</h2>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="#">Newsroom</a></li>
+              <li><a href="#">Partners</a><span class="footer__tag">New</span></li>
+              <li><a href="#contact">Contact US</a></li>
+            </ul>
+          </div>
+          <div class="footer__connect">
+            <form class="footer__form" onsubmit="event.preventDefault(); this.querySelector('button').textContent = 'Subscribed ✓';">
+              <label class="sr-only" for="footer-email">Email address</label>
+              <input id="footer-email" class="footer__input" type="email" placeholder="Enter email" required />
+              <button type="submit" class="footer__subscribe">Subscribe</button>
+            </form>
+            <ul class="footer__social">
+              <li><a href="#" aria-label="Facebook"><img src="assets/footer/facebook.svg" width="16.6667" height="16.6667" alt="" /></a></li>
+              <li><a href="#" aria-label="Instagram"><img src="assets/footer/instagram.svg" width="16.666" height="16.666" alt="" /></a></li>
+              <li><a href="#" aria-label="TikTok"><img src="assets/footer/tiktok.svg" width="13.3333" height="15" alt="" /></a></li>
+              <li><a href="#" aria-label="YouTube"><img src="assets/footer/youtube.svg" width="18.1006" height="15" alt="" /></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>©2025 – VortixQ All Rights Reserved.</p>
+        <ul class="footer__legal">
+          <li><a href="#">Term and Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // FAQ accordion: one answer open at a time
+    document.querySelectorAll('.faq-item__q').forEach(btn => btn.addEventListener('click', () => {
+      const item = btn.parentElement, open = !item.classList.contains('is-open');
+      document.querySelectorAll('.faq-item').forEach(i => { i.classList.remove('is-open'); i.firstElementChild.setAttribute('aria-expanded', 'false'); });
+      if (open) { item.classList.add('is-open'); btn.setAttribute('aria-expanded', 'true'); }
+    }));
+  </script>
+  <script>
+    // Testimonial carousel: 3 stories from the design, shown twice to fill the 6 dots.
+    (() => {
+      const stories = [
+        { bg: '#f5f5ff', photo: 'assets/testimonials/avatar.jpg', badge: '<span class="tm-badge" style="background:#7a3cee"><img src="assets/testimonials/logo-purple.svg" width="17" height="17" alt=""></span>',
+          company: '@Soflan', stat: '2,000', statText: 'Huge saved 2,000 hours by inefficient.' },
+        { bg: '#fceff1', photo: 'assets/testimonials/avatar.jpg', badge: '<span class="tm-badge" style="background:#e20714"><img src="assets/testimonials/logo-red.svg" width="22.118" height="17.252" alt=""></span>',
+          company: '@NextGen', stat: '35%', statText: 'NextGen Increased Sales by 20%' },
+        { bg: '#f8fbe7', photo: 'assets/persona-ceo.jpg', badge: '<span class="tm-badge tm-badge--img"><img src="assets/testimonials/badge-yellow.svg" width="49.871" height="49.7496" alt=""></span>',
+          company: '@Demo.com', stat: '100%', statText: 'Bost Review participation<br>on Review business', nowrap: true },
+      ];
+      const slides = [...stories, ...stories];
+      const track = document.querySelector('[data-track]');
+      const dots = document.querySelector('[data-dots]');
+
+      track.innerHTML = slides.map((s, i) => `
+        <article class="tm-card" style="background:${s.bg}" aria-roledescription="slide" aria-label="${i + 1} of ${slides.length}">
+          <div class="tm-card__person">
+            <div class="tm-avatar">
+              <span class="tm-photo"><img src="${s.photo}" alt="Cody Lee"></span>
+              ${s.badge}
+            </div>
+            <div class="tm-card__who">
+              <h3>Cody Lee</h3>
+              <p>Chief People Officer <span>${s.company}</span></p>
+            </div>
+          </div>
+          <div class="tm-card__body">
+            <blockquote>I underestimated just how valuable our investment in would prove to be...as a small business we’ve set a gold standard</blockquote>
+            <span class="tm-card__rule" aria-hidden="true"></span>
+            <div class="tm-card__stat"><strong>${s.stat}</strong><span${s.nowrap ? ' class="nowrap"' : ''}>${s.statText}</span></div>
+          </div>
+        </article>`).join('');
+
+      dots.innerHTML = slides.map((_, i) =>
+        `<button type="button" class="carousel__dot" role="tab" aria-label="Testimonial ${i + 1}"></button>`).join('');
+
+      const cards = [...track.children];
+      const dotEls = [...dots.children];
+      let current = 1;   // design shows the second dot active
+      let timer;
+
+      function go(i) {
+        current = (i + slides.length) % slides.length;
+        const frame = track.parentElement.getBoundingClientRect().width;
+        const card = cards[current];
+        track.style.transform = `translateX(${frame / 2 - (card.offsetLeft + card.offsetWidth / 2)}px)`;
+        cards.forEach((c, n) => c.classList.toggle('is-active', n === current));
+        dotEls.forEach((d, n) => { d.setAttribute('aria-selected', n === current); });
+      }
+      const restart = () => { clearInterval(timer); timer = setInterval(() => go(current + 1), 5000); };
+
+      dotEls.forEach((d, n) => d.addEventListener('click', () => { go(n); restart(); }));
+      cards.forEach((c, n) => c.addEventListener('click', () => { go(n); restart(); }));
+      dots.addEventListener('keydown', e => {
+        if (e.key === 'ArrowRight') { go(current + 1); dotEls[current].focus(); restart(); }
+        if (e.key === 'ArrowLeft')  { go(current - 1); dotEls[current].focus(); restart(); }
+      });
+      addEventListener('resize', () => go(current));
+      go(current);
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) restart();
+    })();
+  </script>
+  <script src="layout.js"></script>
+  <script src="vendor/gsap/gsap.min.js"></script>
+  <script src="vendor/gsap/ScrollTrigger.min.js"></script>
+  <script src="motion.js"></script>
+  <script src="about.js"></script>
+  <script src="pricing.js"></script>
+</body>
+</html>
