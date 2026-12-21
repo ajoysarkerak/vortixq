@@ -17,7 +17,7 @@
     scrollTrigger: { trigger: '.about-hero__media', start: 'top 60%', end: 'bottom top', scrub: true } });
 
   reveal('.section-head > *', { y: 24 }, 0.1);
-  reveal('.story', { y: 50 }, 0.12);
+  reveal('.stories .story', { y: 50 }, 0.12);
   reveal('.funfact__head > *', { y: 24 }, 0.1);
   reveal('.stat, .stat__sep', { y: 30 }, 0.08);
   reveal('.faq__head > *', { y: 24 }, 0.1);

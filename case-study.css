@@ -1,0 +1,5 @@
+/* Case Study page (Figma node 198:2756): reuses About story cards, Integrations header/search and blog pager */
+.cs { padding-bottom: 112px; }
+.cs .intg__head { align-items: center; }
+.cs .pager { justify-content: center; margin-top: 24px; }
+@media (max-width: 600px) { .cs { padding-bottom: 56px; } }
