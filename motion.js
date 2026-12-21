@@ -17,7 +17,7 @@
   const $ = (s, c = document) => [...c.querySelectorAll(s)];
 
   // ---------- 1. On load: header + hero ----------
-  const title = document.querySelector('.hero__title');
+  const title = document.querySelector('.hero__title') || document.createElement('h1');
   title.innerHTML = title.textContent.trim().split(/\s+/)
     .map(w => `<span class="word-wrap"><span class="word">${w}</span></span>`).join(' ');
 
@@ -91,7 +91,7 @@
   }
 
   // ---------- Features: one step at a time, screen follows ----------
-  const fSec = document.querySelector(".features");
+  const fSec = document.querySelector(".features") || document.createElement("section");
   const fItems = $(".feature");
   const shots = $(".feature-shot");
   let fActive = -1;

@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1440" height="488" viewBox="0 0 1440 488" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mask group">
+<mask id="mask0_0_77" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="488">
+<rect id="Rectangle 40338" width="1440" height="488" fill="#330191"/>
+</mask>
+<g mask="url(#mask0_0_77)">
+<path id="pattern" opacity="0.04" d="M-26.8053 243.879C67.6865 299.168 268.886 363.282 317.749 177.422C378.828 -54.9023 674.007 -15.2145 711.406 163.978C760.333 398.404 976.45 416.629 1097.1 159.577C1184.22 -26.0489 1401.17 133.003 1492.43 243.94" stroke-width="28" stroke="white"/>
+</g>
+</g>
+</svg>
