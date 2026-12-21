@@ -1,0 +1,6 @@
+/* Case Study Details page (Figma node 203:2850): article/sidebar reuse blog-details + blogs styles */
+.csd__hero { aspect-ratio: 781 / 420; }
+.csd__gallery .sd__pair-img { height: 152px; }
+.csd__gallery .sd__pair-img img { position: static; width: 100%; height: 100%; object-fit: cover; }
+.csd-page .funfact { margin-top: 80px; }
+@media (max-width: 700px) { .csd-page .funfact { margin-top: 56px; } }
