@@ -1238,3 +1238,5 @@ img { max-width: none; }
 .testimonial__badge { position: absolute; left: 13px; bottom: 14px; width: 65px; height: 65px; padding: 10px; border-radius: 12px; display: flex; align-items: center; justify-content: center; }
 .testimonial__badge img { width: 100%; height: 100%; }
 @media (max-width: 600px) { .testimonial__img--cover { translate: none; left: 0; } }
+.footer__heading a { color: inherit; text-decoration: none; }
+.footer__heading a:hover { text-decoration: underline; }

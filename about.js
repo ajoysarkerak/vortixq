@@ -10,7 +10,7 @@
   };
   // Hero: on load
   gsap.timeline({ delay: 0.15, defaults: { ease: 'expo.out' } })
-    .from('.crumbs', { y: 10, autoAlpha: 0, duration: 0.8 })
+    .from('.about-hero .crumbs', { y: 10, autoAlpha: 0, duration: 0.8 })
     .from('.about-hero__head > *', { y: 28, autoAlpha: 0, filter: 'blur(6px)', duration: 1.1, stagger: 0.1 }, 0.1)
     .from('.about-hero__media', { y: 60, scale: 0.96, autoAlpha: 0, duration: 1.4 }, 0.4);
   gsap.to('.about-hero__media img', { yPercent: 8, scale: 1.06, ease: 'none',

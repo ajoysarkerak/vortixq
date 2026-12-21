@@ -1,0 +1,24 @@
+/* Services page (Figma node 157:502). Cards/showcase reuse styles.css (.svc-*),
+   split hero reuses feature.css, FAQ/news reuse about.css. */
+.shero { position: relative; max-width: var(--page-max); margin: 0 auto; padding: 15px var(--gutter) 80px; }
+.shero .crumbs { margin-bottom: 30px; }
+.shero__title { max-width: 595px; margin: 0 auto 40px; text-align: center; font: 600 40px/52px "Onest", sans-serif; letter-spacing: -0.015em; color: var(--headline); }
+.shero__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.shero__grid .svc-item--card { width: auto; max-width: none; }
+.shero__grid .svc-item__text { min-height: 48px; }
+.shero__showcase { margin-top: 40px; }
+.fhero--plain { padding-top: 0; }
+.fhero--plain .fhero__row { margin-top: 0; }
+.services-page .faq-wrap { padding-top: 160px; }
+.services-page .news { padding-top: 80px; }
+
+@media (max-width: 960px) {
+  .shero__grid { grid-template-columns: 1fr 1fr; }
+  .shero__title { font-size: 32px; line-height: 42px; }
+}
+@media (max-width: 600px) {
+  .shero { padding-bottom: 56px; }
+  .shero__grid { grid-template-columns: 1fr; }
+  .shero__title { font-size: 28px; line-height: 36px; }
+  .services-page .faq-wrap, .services-page .news { padding-top: 56px; }
+}

@@ -1,8 +1,9 @@
 // Features page hero entrance (GSAP)
 (() => {
   if (!document.documentElement.classList.contains('motion') || !window.gsap) return;
-  gsap.timeline({ delay: 0.15, defaults: { ease: 'expo.out' } })
-    .from('.crumbs', { y: 10, autoAlpha: 0, duration: 0.8 })
+  const plain = document.querySelector('.fhero--plain'); // on Services it sits mid-page: play on scroll
+  gsap.timeline({ delay: plain ? 0 : 0.15, defaults: { ease: 'expo.out' }, scrollTrigger: plain ? { trigger: plain, start: 'top 75%', once: true } : undefined })
+    .from('.fhero .crumbs', { y: 10, autoAlpha: 0, duration: 0.8 })
     .from('.fhero__copy > *', { y: 30, autoAlpha: 0, filter: 'blur(6px)', duration: 1.1, stagger: 0.1 }, 0.1)
     .from('.fhero__img', { scale: 0.92, autoAlpha: 0, duration: 1.4 }, 0.3)
     .from('.fhero__card', { y: -30, x: -20, autoAlpha: 0, duration: 1.1 }, 0.7)
