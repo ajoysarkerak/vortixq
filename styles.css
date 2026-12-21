@@ -1149,8 +1149,6 @@ img { max-width: none; }
   .personas, .integrations, .cta-banner-wrap { padding-bottom: 56px; }
   .service__inner, .testimonials, .pricing { padding-top: 56px; padding-bottom: 56px; }
 
-  .persona { width: 72vw; max-width: 240px; scroll-snap-align: center; }
-  .persona__card { width: 100%; height: auto; aspect-ratio: 180 / 400; }
 
   .svc-item--card { flex-basis: 100%; }
   .tm-card { padding: 24px 18px; }
@@ -1179,3 +1177,58 @@ img { max-width: none; }
 @keyframes logos-marquee { to { transform: translateX(-33.3333%); } }
 @media (max-width: 600px) { .logos .logos__cell { width: 200px; } .logos__track { animation-duration: 22s; } }
 @media (prefers-reduced-motion: reduce) { .logos__track { animation-duration: 90s; } }
+
+/* ---------- Features: scroll-driven steps ---------- */
+.feature { transition: opacity .5s var(--ease-out, ease); cursor: pointer; }
+.features.is-stepped .feature:not(.is-active) { opacity: .38; }
+.features.is-stepped .feature.is-active { opacity: 1; }
+.feature-shot { transition: opacity .7s cubic-bezier(.16,1,.3,1), transform .9s cubic-bezier(.16,1,.3,1); }
+.features__screen .feature-shot--alt {
+  position: absolute; inset: 0; width: 100%; height: 100%; left: 0; top: 0;
+  object-fit: cover; object-position: left top; background: #fff;
+}
+.features__screen .feature-shot:not(.is-active) { opacity: 0; transform: translateY(24px) scale(1.02); }
+
+/* ---------- Team accordion ----------
+   Total row width stays 1200: one open card (588) + three folded (180). */
+.persona { cursor: pointer; transition: width .7s cubic-bezier(.16,1,.3,1); outline: none; }
+.persona:focus-visible .persona__card, .persona:focus-visible .testimonial { box-shadow: 0 0 0 3px var(--purple); }
+.persona.is-open { width: 588px; }
+.persona:not(.is-open) { width: 180px; }
+.persona__card { width: 100%; transition: box-shadow .4s; }
+.persona__photo { object-position: center 25%; }
+.persona__photo--hr { position: static; width: 100%; height: 100%; object-fit: cover; }
+.persona__caption { width: 100%; max-width: 408px; }
+.persona__desc { transition: opacity .5s .15s, max-height .6s cubic-bezier(.16,1,.3,1); max-height: 66px; overflow: hidden; }
+.persona:not(.is-open) .persona__desc { opacity: 0; max-height: 0; transition-delay: 0s; }
+.persona__label { white-space: nowrap; }
+
+/* featured card folds down to just its photo */
+.persona--featured .testimonial { width: 100%; overflow: hidden; }
+.testimonial__quote, .testimonial__author { width: 365px; transition: opacity .45s .25s; }
+.testimonial__author { width: 147px; }
+.persona--featured:not(.is-open) .testimonial__quote,
+.persona--featured:not(.is-open) .testimonial__author { opacity: 0; transition-delay: 0s; }
+
+/* Phones/tablets: same accordion, scaled to fit the screen (--pz set in JS) */
+@media (max-width: 1200px) {
+  .personas__row { zoom: var(--pz, 1); scroll-snap-type: none; }
+}
+/* Phones: the accordion runs vertically instead */
+@media (max-width: 600px) {
+  .personas__row { zoom: 1; flex-direction: column; overflow: visible; gap: 16px; }
+  .persona, .persona.is-open, .persona:not(.is-open) { width: 100%; gap: 12px; }
+  .persona__card { height: 340px; transition: height .7s cubic-bezier(.16,1,.3,1); }
+  .persona:not(.is-open) .persona__card { height: 96px; }
+  .persona__logo { top: auto; bottom: 14px; transition: opacity .3s; }
+  .persona:not(.is-open) .persona__logo { opacity: 0; }
+  .persona--featured .testimonial { width: calc(100% / var(--tz, 1)); zoom: var(--tz, 1); transition: height .7s cubic-bezier(.16,1,.3,1); }
+  .persona--featured:not(.is-open) .testimonial { height: calc(96px / var(--tz, 1)); }
+  .persona--featured:not(.is-open) .testimonial__photo { width: calc(100% - 16px); }
+  .testimonial__img { left: 50%; translate: -50% 0; }
+}
+@media (min-width: 961px) {
+  .features { align-items: stretch; }
+  .features > .fit-box { position: sticky; top: max(96px, calc(50vh - 246px + 36px)); align-self: flex-start; }
+  .feature-list { gap: 56px; padding-bottom: 12vh; }
+}

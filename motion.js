@@ -65,7 +65,7 @@
       onEnter: batch => gsap.to(batch, {
         autoAlpha: 1, x: 0, y: 0, scale: 1, filter: 'blur(0px)',
         duration: 1.1, stagger: stagger || 0,
-        clearProps: 'transform,filter', // hand back to CSS hover effects
+        clearProps: 'transform,filter,opacity,visibility', // hand back to CSS
       }),
     });
   }
@@ -89,6 +89,27 @@
       })),
     });
   }
+
+  // ---------- Features: one step at a time, screen follows ----------
+  const fSec = document.querySelector(".features");
+  const fItems = $(".feature");
+  const shots = $(".feature-shot");
+  let fActive = -1;
+  const setFeature = i => {
+    if (i === fActive) return;
+    fActive = i;
+    fItems.forEach((f, k) => f.classList.toggle("is-active", k === i));
+    shots.forEach((s, k) => s.classList.toggle("is-active", k === i % shots.length));
+  };
+  fSec.classList.add("is-stepped");
+  setFeature(0);
+  fItems.forEach((f, i) => f.addEventListener("click", () => setFeature(i)));
+  // Whichever feature crosses the middle of the screen is active; on desktop
+  // the image beside the list is sticky (CSS), so you watch it change.
+  fItems.forEach((f, i) => ScrollTrigger.create({
+    trigger: f, start: "top 55%", end: "bottom 55%",
+    onToggle: s => s.isActive && setFeature(i),
+  }));
 
   // ---------- 3. Subtle parallax (scrubbed) ----------
   const mm = gsap.matchMedia();

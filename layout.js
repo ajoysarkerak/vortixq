@@ -11,7 +11,6 @@
     // [selector, design width, design height, options]
     ['.showcase__canvas',    1440, 620, { band: true }],
     ['.features__visual',    612,  492],
-    ['.testimonial',         588,  397],
     ['.svc-card',            560,  383],
     ['.integrations__grid',  1201, 637],
   ];
@@ -48,7 +47,7 @@
       }
 
       const r = avail / w, s = r >= 0.99 ? 1 : r;  // ignore sub-pixel shortfalls
-      el.style.scale = s === 1 ? '' : s;
+      el.style.zoom = s === 1 ? '' : s;   // zoom, not scale: GSAP never clears it
       box.style.width = `${w * s}px`;
       box.style.height = `${h * s}px`;
     }
@@ -84,4 +83,30 @@
   menu.addEventListener('click', e => { if (e.target.closest('a')) setOpen(false); });
   addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('is-open')) { setOpen(false); toggle.focus(); } });
   matchMedia('(min-width: 961px)').addEventListener('change', e => { if (e.matches) setOpen(false); });
+})();
+
+// ---- Team accordion: click a card to open it, the rest fold ----
+(() => {
+  const row = document.querySelector('.personas__row');
+  if (!row) return;
+  const cards = [...row.querySelectorAll('.persona')];
+  const open = card => cards.forEach(c => {
+    c.classList.toggle('is-open', c === card);
+    c.setAttribute('aria-expanded', c === card);
+  });
+  cards.forEach(c => {
+    c.tabIndex = 0;
+    c.setAttribute('role', 'button');
+    c.setAttribute('aria-expanded', c.classList.contains('is-open'));
+    c.addEventListener('click', () => open(c));
+    c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(c); } });
+  });
+  // Scale the 1200px-wide row down on smaller screens
+  const fit = () => {
+    const avail = row.parentElement.clientWidth -
+      parseFloat(getComputedStyle(row.parentElement).paddingLeft) * 2;
+    row.style.setProperty('--pz', Math.min(1, avail / 1200).toFixed(4));
+    row.style.setProperty('--tz', Math.min(1, avail / 588).toFixed(4));
+  };
+  addEventListener('resize', fit); fit();
 })();
