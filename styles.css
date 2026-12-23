@@ -956,7 +956,7 @@ ul { list-style: none; margin: 0; padding: 0; }
   letter-spacing: -0.01em;
 }
 .footer__input::placeholder { color: rgba(255, 255, 255, 0.6); }
-.footer__input:focus { outline: none; border-color: var(--purple); }
+.footer__input:focus { outline: none; border-color: #a987ff; }
 .footer__subscribe {
   padding: 12px 20px;
   border: 0;
@@ -1280,7 +1280,15 @@ img { max-width: none; }
 .btn:hover { transform: translateY(-1px); box-shadow: 0 8px 20px -8px rgba(51,1,145,.35); }
 .btn:active, .signin__continue:active, .contact__submit:active, .fp__send:active, .done__back:active { transform: translateY(0) scale(.98); }
 a, button { -webkit-tap-highlight-color: transparent; }
-:focus-visible { outline: 2px solid var(--purple); outline-offset: 3px; border-radius: 4px; }
+:focus-visible { outline: 2px solid var(--purple); outline-offset: 3px; } /* follows each element's own corners */
+/* Autofill: keep each field's own look instead of the browser's pale box */
+input:is(:autofill, :-webkit-autofill), textarea:is(:autofill, :-webkit-autofill) {
+  -webkit-background-clip: text !important; background-clip: text !important;
+  -webkit-text-fill-color: var(--field-ink, #0f172a) !important; caret-color: var(--field-ink, #0f172a);
+}
+.footer__input { --field-ink: #fff; padding-inline: 16px; text-overflow: ellipsis; }
+.footer__input:is(:autofill, :-webkit-autofill) { box-shadow: inset 0 0 0 99px rgba(255,255,255,.06); }
+.field input { --field-ink: #6319ff; }
 .footer__input.is-invalid { box-shadow: 0 0 0 2px #e5484d inset; }
 .footer__social a { transition: transform .25s cubic-bezier(.16,1,.3,1), background .2s; }
 .footer__social a:hover { transform: translateY(-3px); }

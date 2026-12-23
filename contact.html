@@ -59,6 +59,8 @@
               <img src="assets/arrow-down.svg" width="20" height="20" alt="" />
             </button>
             <div class="nav__menu" id="menu-resource">
+              <a class="nav__menu-link" href="index.html"><strong>Home 1</strong><span>The purple landing page</span></a>
+              <a class="nav__menu-link" href="home-2.html"><strong>Home 2</strong><span>The blue landing page</span></a>
               <a class="nav__menu-link" href="feature.html"><strong>Features</strong><span>Everything VortixQ can do</span></a>
               <a class="nav__menu-link" href="integrations.html"><strong>Integrations</strong><span>Connect your favourite tools</span></a>
               <a class="nav__menu-link" href="team.html"><strong>Our Team</strong><span>The people behind the product</span></a>
@@ -100,6 +102,8 @@
           <details open>
             <summary>Resource</summary>
             <ul>
+              <li><a href="index.html">Home 1</a></li>
+              <li><a href="home-2.html">Home 2</a></li>
               <li><a href="feature.html">Features</a></li>
               <li><a href="integrations.html">Integrations</a></li>
               <li><a href="team.html">Our Team</a></li>
@@ -134,19 +138,19 @@
           <div class="contact__media">
             <img class="contact__photo" src="assets/contact/photo.jpg" width="520" height="340" alt="Three teammates reviewing work together at a desk" />
             <div class="contact__stat"><span>22</span><p>Years of experiences</p></div>
-            <a class="contact__mail" href="mailto:Qaxtix@gmail.com">
+            <a class="contact__mail" href="mailto:hello@example.com">
               <img src="assets/contact/sms.svg" width="56" height="56" alt="" />
-              <span class="contact__mail-text"><strong>Email</strong><span>Qaxtix@gmail.com</span></span>
+              <span class="contact__mail-text"><strong>Email</strong><span>hello@example.com</span></span>
               <span class="contact__mail-go"><img src="assets/contact/arrow-right.svg" width="32" height="32" alt="" /></span>
             </a>
           </div>
         </div>
         <form class="contact__form" novalidate>
           <div class="contact__grid">
-            <label class="field" for="name"><span class="field__label">Full name</span><input id="name" name="name" type="text" placeholder="Enter name here" required /></label>
-            <label class="field" for="company"><span class="field__label">Company name</span><input id="company" name="company" type="text" placeholder="Qaxtix agency" /></label>
-            <label class="field" for="email"><span class="field__label">Your email</span><input id="email" name="email" type="email" placeholder="Qaxtix@exaplme.com" required /></label>
-            <label class="field" for="phone"><span class="field__label">Your Phone number</span><input id="phone" name="phone" type="tel" placeholder="+88012325800" /></label>
+            <label class="field" for="name"><span class="field__label">Full name</span><input id="name" name="name" autocomplete="name" type="text" placeholder="Enter name here" required /></label>
+            <label class="field" for="company"><span class="field__label">Company name</span><input id="company" name="company" autocomplete="organization" type="text" placeholder="VortixQ agency" /></label>
+            <label class="field" for="email"><span class="field__label">Your email</span><input id="email" name="email" autocomplete="email" type="email" placeholder="hello@example.com" required /></label>
+            <label class="field" for="phone"><span class="field__label">Your Phone number</span><input id="phone" name="phone" autocomplete="tel" type="tel" placeholder="+88012325800" /></label>
           </div>
           <fieldset class="contact__subject">
             <legend>Subject</legend>
@@ -272,7 +276,7 @@
           <div class="footer__connect">
             <form class="footer__form" novalidate>
               <label class="sr-only" for="footer-email">Email address</label>
-              <input id="footer-email" class="footer__input" type="email" placeholder="Enter email" required />
+              <input id="footer-email" class="footer__input" autocomplete="email" type="email" placeholder="Enter email" required />
               <button type="submit" class="footer__subscribe">Subscribe</button>
             </form>
             <ul class="footer__social">

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="185.763" height="185.762" viewBox="200.434 108.42 185.763 185.762" fill="none">
+<g id="Group_10" filter="url(#filter9_d_1_1009)">
+<path id="Vector_66" d="M293.315 269.524C335.533 269.524 369.757 235.299 369.757 193.082C369.757 150.864 335.533 116.64 293.315 116.64C251.097 116.64 216.873 150.864 216.873 193.082C216.873 235.299 251.097 269.524 293.315 269.524Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter9_d_1_1009" x="200.434" y="108.42" width="185.763" height="185.762" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="8.21956"/>
+<feGaussianBlur stdDeviation="8.21956"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.343614 0 0 0 0 0.154931 0 0 0 0 0.808333 0 0 0 0.18 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1009"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1009" result="shape"/>
+</filter>
+</defs>
+</svg>
