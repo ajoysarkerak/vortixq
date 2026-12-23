@@ -4,11 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>VortixQ – Create High-Quality Content in Seconds</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&amp;display=swap" />
   <link rel="stylesheet" href="fonts.css" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=4" />
   <link rel="stylesheet" href="motion.css" />
   <link rel="stylesheet" href="home-2.css" />
   <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion");</script>
@@ -36,6 +33,17 @@
           <img src="assets/home2/wordmark.svg" width="88.5385" height="18.0617" alt="VortixQ" />
         </a>
         <ul class="nav__links">
+          <li class="nav__item">
+            <button class="nav__link nav__link--lg nav__dropdown" type="button" aria-expanded="false" aria-controls="menu-home" data-current>
+              Home
+              <img src="assets/home2/caret.svg" width="20" height="20" alt="" />
+            </button>
+            <div class="nav__menu nav__menu--homes" id="menu-home">
+              <a class="nav__menu-link home-card" href="index.html"><img src="assets/menu/home-1.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 1</strong></a>
+              <a class="nav__menu-link home-card" href="home-2.html" aria-current="page"><img src="assets/menu/home-2.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 2</strong></a>
+              <a class="nav__menu-link home-card" href="home-3.html"><img src="assets/menu/home-3.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 3</strong></a>
+            </div>
+          </li>
           <li><a href="services.html" class="nav__link nav__link--lg">Products</a></li>
           <li class="nav__item">
             <button class="nav__link nav__link--lg nav__dropdown" type="button" aria-expanded="false" aria-controls="menu-resource">
@@ -43,17 +51,13 @@
               <img src="assets/home2/caret.svg" width="20" height="20" alt="" />
             </button>
             <div class="nav__menu" id="menu-resource">
-              <a class="nav__menu-link" href="index.html"><strong>Home 1</strong><span>The purple landing page</span></a>
-              <a class="nav__menu-link" href="home-2.html"><strong>Home 2</strong><span>The blue landing page</span></a>
               <a class="nav__menu-link" href="feature.html"><strong>Features</strong><span>Everything VortixQ can do</span></a>
               <a class="nav__menu-link" href="integrations.html"><strong>Integrations</strong><span>Connect your favourite tools</span></a>
               <a class="nav__menu-link" href="team.html"><strong>Our Team</strong><span>The people behind the product</span></a>
               <a class="nav__menu-link" href="contact.html"><strong>Contact Us</strong><span>Talk to our team</span></a>
             </div>
           </li>
-          <li><a href="case-study.html" class="nav__link">Case Study</a></li>
           <li><a href="pricing.html" class="nav__link">Pricing</a></li>
-          <li><a href="blogs.html" class="nav__link">Blog</a></li>
         </ul>
       <div class="nav__actions">
         <a href="signin.html" class="btn h2-btn--line">Sign In</a>
@@ -67,6 +71,16 @@
     <!-- Mobile menu -->
     <div class="mobile-menu" id="mobile-menu" hidden>
       <ul class="mobile-menu__links">
+        <li class="mobile-menu__group">
+          <details>
+            <summary>Home</summary>
+            <ul class="home-cards">
+              <li><a href="index.html"><img src="assets/menu/home-1.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 1</strong></a></li>
+              <li><a href="home-2.html" aria-current="page"><img src="assets/menu/home-2.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 2</strong></a></li>
+              <li><a href="home-3.html"><img src="assets/menu/home-3.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 3</strong></a></li>
+            </ul>
+          </details>
+        </li>
         <li><a href="about.html">About Us</a></li>
         <li class="mobile-menu__group">
           <details>
@@ -85,8 +99,6 @@
           <details>
             <summary>Resource</summary>
             <ul>
-              <li><a href="index.html">Home 1</a></li>
-              <li><a href="home-2.html">Home 2</a></li>
               <li><a href="feature.html">Features</a></li>
               <li><a href="integrations.html">Integrations</a></li>
               <li><a href="team.html">Our Team</a></li>
@@ -94,9 +106,7 @@
             </ul>
           </details>
         </li>
-        <li><a href="case-study.html">Case Study</a></li>
         <li><a href="pricing.html">Pricing</a></li>
-        <li><a href="blogs.html">Blog</a></li>
       </ul>
       <div class="mobile-menu__actions">
         <a href="signin.html" class="btn btn--outline-soft">Sign In</a>
@@ -196,35 +206,35 @@
       </div>
       <ul class="h2-suite__grid">
         <li>
-          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3>Billing Automation</h3></div>
+          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3><a href="service-details.html?service=billing-automation">Billing Automation</a></h3></div>
           <p>Bill custom deals on auto-pilot <br />with AI</p>
         </li>
         <li>
-          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3>CPQ</h3></div>
+          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3><a href="service-details.html?service=cpq">CPQ</a></h3></div>
           <p>Craft sales quotes that win deals.</p>
         </li>
         <li>
-          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3>Revenue Recognition</h3></div>
+          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3><a href="service-details.html?service=revenue-recognition">Revenue Recognition</a></h3></div>
           <p>ASC606 revenue recognition, assisted by AI.</p>
         </li>
         <li>
-          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3>Contract Intake</h3></div>
+          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3><a href="service-details.html?service=contract-intake">Contract Intake</a></h3></div>
           <p>Process contracts in real-time <br />with AI</p>
         </li>
         <li>
-          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3>Agents</h3></div>
+          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3><a href="service-details.html?service=agents">Agents</a></h3></div>
           <p>Let agents handle the receivables busywork.</p>
         </li>
         <li>
-          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3>Reporting</h3></div>
+          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3><a href="service-details.html?service=reporting">Reporting</a></h3></div>
           <p>APIs for real-time event ingestion.</p>
         </li>
         <li>
-          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3>Invoicing</h3></div>
+          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3><a href="service-details.html?service=invoicing">Invoicing</a></h3></div>
           <p>Issue professional invoices in seconds</p>
         </li>
         <li>
-          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3>Usage Metering</h3></div>
+          <div class="h2-suite__top"><span class="h2-suite__icon"><img src="assets/home2/database.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span><h3><a href="service-details.html?service=usage-metering">Usage Metering</a></h3></div>
           <p>APIs for real-time event ingestion <br />assisted by AI</p>
         </li>
       </ul>
@@ -497,7 +507,7 @@
             </div>
           </form>
           <nav class="h2-foot__cols" aria-label="Footer">
-            <div class="h2-foot__col"><h2>Quick Links</h2><ul><li><a href="home-2.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="blogs.html">Blogs</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="feature.html">Overview</a></li></ul></div>
+            <div class="h2-foot__col"><h2>Quick Links</h2><ul><li><a href="home-2.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="blogs.html">Blogs</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="feature.html">Features</a></li></ul></div>
             <div class="h2-foot__col"><h2>Resources</h2><ul><li><a href="blogs.html">All Blogs</a></li><li><a href="team.html">Community</a></li><li><a href="integrations.html">Documentation</a></li><li><a href="case-study.html">Case Study</a><span>Update</span></li><li><a href="contact.html">Support &amp; Helps</a></li></ul></div>
             <div class="h2-foot__col"><h2>Company</h2><ul><li><a href="about.html">About Us</a></li><li><a href="blogs.html">Newsroom</a></li><li><a href="team.html#partners">Partners</a><span>New</span></li><li><a href="contact.html">Contact US</a></li></ul></div>
           </nav>
@@ -517,7 +527,7 @@
   </footer>
 
   <script src="layout.js"></script>
-  <script src="site.js"></script>
+  <script src="site.js?v=4"></script>
   <script src="home-2.js"></script>
   <script src="vendor/gsap/gsap.min.js"></script>
   <script src="vendor/gsap/ScrollTrigger.min.js"></script>

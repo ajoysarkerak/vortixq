@@ -7,7 +7,7 @@
   <link rel="preload" href="assets/fonts/InterDisplay-Regular.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/InterDisplay-Medium.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="fonts.css" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=4" />
   <link rel="stylesheet" href="motion.css" />
   <link rel="stylesheet" href="about.css" />
   <link rel="stylesheet" href="feature.css" />
@@ -39,6 +39,17 @@
           <img src="assets/wordmark.svg" width="88.5385" height="18.0617" alt="VortixQ" />
         </a>
         <ul class="nav__links">
+          <li class="nav__item">
+            <button class="nav__link nav__link--lg nav__dropdown" type="button" aria-expanded="false" aria-controls="menu-home">
+              Home
+              <img src="assets/arrow-down.svg" width="20" height="20" alt="" />
+            </button>
+            <div class="nav__menu nav__menu--homes" id="menu-home">
+              <a class="nav__menu-link home-card" href="index.html"><img src="assets/menu/home-1.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 1</strong></a>
+              <a class="nav__menu-link home-card" href="home-2.html"><img src="assets/menu/home-2.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 2</strong></a>
+              <a class="nav__menu-link home-card" href="home-3.html"><img src="assets/menu/home-3.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 3</strong></a>
+            </div>
+          </li>
           <li><a href="about.html" class="nav__link nav__link--lg">About Us</a></li>
           <li class="nav__item">
             <button class="nav__link nav__link--lg nav__dropdown" type="button" aria-expanded="false" aria-controls="menu-services" data-current="true">
@@ -60,17 +71,13 @@
               <img src="assets/arrow-down.svg" width="20" height="20" alt="" />
             </button>
             <div class="nav__menu" id="menu-resource">
-              <a class="nav__menu-link" href="index.html"><strong>Home 1</strong><span>The purple landing page</span></a>
-              <a class="nav__menu-link" href="home-2.html"><strong>Home 2</strong><span>The blue landing page</span></a>
               <a class="nav__menu-link" href="feature.html"><strong>Features</strong><span>Everything VortixQ can do</span></a>
               <a class="nav__menu-link" href="integrations.html"><strong>Integrations</strong><span>Connect your favourite tools</span></a>
               <a class="nav__menu-link" href="team.html"><strong>Our Team</strong><span>The people behind the product</span></a>
               <a class="nav__menu-link" href="contact.html"><strong>Contact Us</strong><span>Talk to our team</span></a>
             </div>
           </li>
-          <li><a href="case-study.html" class="nav__link">Case Study</a></li>
           <li><a href="pricing.html" class="nav__link">Pricing</a></li>
-          <li><a href="blogs.html" class="nav__link">Blog</a></li>
         </ul>
       </div>
       <div class="nav__actions">
@@ -85,6 +92,16 @@
     <!-- Mobile menu -->
     <div class="mobile-menu" id="mobile-menu" hidden>
       <ul class="mobile-menu__links">
+        <li class="mobile-menu__group">
+          <details>
+            <summary>Home</summary>
+            <ul class="home-cards">
+              <li><a href="index.html"><img src="assets/menu/home-1.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 1</strong></a></li>
+              <li><a href="home-2.html"><img src="assets/menu/home-2.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 2</strong></a></li>
+              <li><a href="home-3.html"><img src="assets/menu/home-3.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 3</strong></a></li>
+            </ul>
+          </details>
+        </li>
         <li><a href="about.html">About Us</a></li>
         <li class="mobile-menu__group">
           <details open>
@@ -103,8 +120,6 @@
           <details>
             <summary>Resource</summary>
             <ul>
-              <li><a href="index.html">Home 1</a></li>
-              <li><a href="home-2.html">Home 2</a></li>
               <li><a href="feature.html">Features</a></li>
               <li><a href="integrations.html">Integrations</a></li>
               <li><a href="team.html">Our Team</a></li>
@@ -112,9 +127,7 @@
             </ul>
           </details>
         </li>
-        <li><a href="case-study.html">Case Study</a></li>
         <li><a href="pricing.html">Pricing</a></li>
-        <li><a href="blogs.html">Blog</a></li>
       </ul>
       <div class="mobile-menu__actions">
         <a href="signin.html" class="btn btn--outline-soft">Start for free</a>
@@ -136,42 +149,42 @@
           <article class="svc-item svc-item--card">
             <div class="svc-item__head">
               <span class="svc-icon"><img src="assets/service/icon-sale-tag.svg" width="28" height="28" alt="" /></span>
-              <h3 class="svc-item__title"><a href="service-details.html">Sales Automation</a></h3>
+              <h3 class="svc-item__title"><a href="service-details.html?service=sales-automation">Sales Automation</a></h3>
             </div>
             <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
           </article>
           <article class="svc-item svc-item--card">
             <div class="svc-item__head">
               <span class="svc-icon"><img src="assets/service/icon-database-restore.svg" width="28" height="28" alt="" /></span>
-              <h3 class="svc-item__title">Customer Data Platform</h3>
+              <h3 class="svc-item__title"><a href="service-details.html?service=customer-data-platform">Customer Data Platform</a></h3>
             </div>
             <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
           </article>
           <article class="svc-item svc-item--card">
             <div class="svc-item__head">
               <span class="svc-icon"><img src="assets/service/icon-credit-card-pos.svg" width="28" height="28" alt="" /></span>
-              <h3 class="svc-item__title">Payroll Management</h3>
+              <h3 class="svc-item__title"><a href="service-details.html?service=payroll-management">Payroll Management</a></h3>
             </div>
             <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
           </article>
           <article class="svc-item svc-item--card">
             <div class="svc-item__head">
               <span class="svc-icon"><img src="assets/service/icon-file-management.svg" width="28" height="28" alt="" /></span>
-              <h3 class="svc-item__title">Lead Management</h3>
+              <h3 class="svc-item__title"><a href="service-details.html?service=lead-management">Lead Management</a></h3>
             </div>
             <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
           </article>
           <article class="svc-item svc-item--card">
             <div class="svc-item__head">
               <span class="svc-icon"><img src="assets/service/icon-new-job.svg" width="28" height="28" alt="" /></span>
-              <h3 class="svc-item__title">Recruiting Systems</h3>
+              <h3 class="svc-item__title"><a href="service-details.html?service=recruiting-systems">Recruiting Systems</a></h3>
             </div>
             <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
           </article>
           <article class="svc-item svc-item--card">
             <div class="svc-item__head">
               <span class="svc-icon"><img src="assets/service/icon-api.svg" width="28" height="28" alt="" /></span>
-              <h3 class="svc-item__title">API Platforms</h3>
+              <h3 class="svc-item__title"><a href="service-details.html?service=api-platforms">API Platforms</a></h3>
             </div>
             <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
           </article>
@@ -182,7 +195,7 @@
               <div class="svc-item">
                 <div class="svc-item__head">
                   <span class="svc-icon"><img src="assets/service/icon-database-add.svg" width="28" height="28" alt="" /></span>
-                  <h3 class="svc-item__title">Data Analysis</h3>
+                  <h3 class="svc-item__title"><a href="service-details.html?service=data-analysis">Data Analysis</a></h3>
                 </div>
                 <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
               </div>
@@ -198,7 +211,7 @@
               <div class="svc-item">
                 <div class="svc-item__head">
                   <span class="svc-icon"><img src="assets/service/icon-ai-idea.svg" width="28" height="28" alt="" /></span>
-                  <h3 class="svc-item__title">Knowledge Base Tools</h3>
+                  <h3 class="svc-item__title"><a href="service-details.html?service=knowledge-base-tools">Knowledge Base Tools</a></h3>
                 </div>
                 <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
               </div>
@@ -339,7 +352,7 @@
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="blogs.html">Blogs</a></li>
                 <li><a href="pricing.html">Pricing</a></li>
-                <li><a href="feature.html">Overview</a></li>
+                <li><a href="feature.html">Features</a></li>
               </ul>
             </div>
             <div class="footer__col">
@@ -365,8 +378,8 @@
             <div class="footer__col">
               <h2 class="footer__heading"><a href="services.html">Services</a></h2>
               <ul>
-                <li><a href="service-details.html?service=sales-automation">AI Automation</a></li>
-                <li><a href="service-details.html?service=customer-data-platform">Data Analytics</a><span class="footer__tag">New</span></li>
+                <li><a href="service-details.html?service=ai-automation">AI Automation</a></li>
+                <li><a href="service-details.html?service=data-analysis">Data Analytics</a><span class="footer__tag">New</span></li>
                 <li><a href="service-details.html?service=payroll-management">Payroll Management</a></li>
                 <li><a href="service-details.html?service=recruiting-systems">Recruiting Systems</a></li>
                 <li><a href="service-details.html?service=lead-management">Lead Management</a></li>
@@ -421,7 +434,7 @@
     }));
   </script>
   <script src="layout.js"></script>
-  <script src="site.js"></script>
+  <script src="site.js?v=4"></script>
   <script src="vendor/gsap/gsap.min.js"></script>
   <script src="vendor/gsap/ScrollTrigger.min.js"></script>
   <script src="motion.js"></script>

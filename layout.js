@@ -13,6 +13,8 @@
     ['.features__visual',    612,  492],
     ['.svc-card',            560,  383],
     ['.integrations__grid',  1201, 637],
+    ['.h3-art',              496,  500],
+    ['.h3-photo',            510,  449],
   ];
 
   const items = [];

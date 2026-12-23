@@ -22,5 +22,3 @@
   .shero__title { font-size: 28px; line-height: 36px; }
   .services-page .faq-wrap, .services-page .news { padding-top: 56px; }
 }
-.svc-item__title a { color: inherit; text-decoration: none; }
-.svc-item__title a:hover { color: var(--purple); }

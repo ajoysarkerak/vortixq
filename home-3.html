@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VortixQ – Powering the Future of AI Automation</title>
+  <link rel="stylesheet" href="fonts.css" />
+  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="motion.css" />
+  <link rel="stylesheet" href="home-2.css" />
+  <link rel="stylesheet" href="home-3.css" />
+  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion");</script>
+</head>
+<body class="home3">
+  <header class="site-header">
+    <!-- Main navigation -->
+    <nav class="nav" aria-label="Main">
+        <a href="home-3.html" class="logo" aria-label="VortixQ home">
+          <span class="logo__mark">
+            <img class="logo__glyph" src="assets/logomark-wrapper.svg" width="30.7948" height="27.0926" alt="" />
+          </span>
+          <img src="assets/wordmark.svg" width="88.5385" height="18.0617" alt="VortixQ" />
+        </a>
+        <ul class="nav__links">
+          <li class="nav__item">
+            <button class="nav__link nav__link--lg nav__dropdown" type="button" aria-expanded="false" aria-controls="menu-home" data-current>
+              Home
+              <img src="assets/arrow-down.svg" width="20" height="20" alt="" />
+            </button>
+            <div class="nav__menu nav__menu--homes" id="menu-home">
+              <a class="nav__menu-link home-card" href="index.html"><img src="assets/menu/home-1.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 1</strong></a>
+              <a class="nav__menu-link home-card" href="home-2.html"><img src="assets/menu/home-2.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 2</strong></a>
+              <a class="nav__menu-link home-card" href="home-3.html" aria-current="page"><img src="assets/menu/home-3.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 3</strong></a>
+            </div>
+          </li>
+          <li><a href="about.html" class="nav__link nav__link--lg">About Us</a></li>
+          <li class="nav__item">
+            <button class="nav__link nav__link--lg nav__dropdown" type="button" aria-expanded="false" aria-controls="menu-services">
+              Services
+              <img src="assets/arrow-down.svg" width="20" height="20" alt="" />
+            </button>
+            <div class="nav__menu" id="menu-services">
+              <a class="nav__menu-link nav__menu-link--all" href="services.html"><strong>All Services</strong><span>Explore everything we offer</span></a>
+              <a class="nav__menu-link" href="service-details.html?service=sales-automation"><span class="nav__menu-ico"><img src="assets/service/icon-sale-tag.svg" width="20" height="20" alt="" /></span><strong>Sales Automation</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=lead-management"><span class="nav__menu-ico"><img src="assets/service/icon-file-management.svg" width="20" height="20" alt="" /></span><strong>Lead Management</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=recruiting-systems"><span class="nav__menu-ico"><img src="assets/service/icon-new-job.svg" width="20" height="20" alt="" /></span><strong>Recruiting Systems</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=customer-data-platform"><span class="nav__menu-ico"><img src="assets/service/icon-database-restore.svg" width="20" height="20" alt="" /></span><strong>Customer Data Platform</strong></a>
+              <a class="nav__menu-link" href="service-details.html?service=payroll-management"><span class="nav__menu-ico"><img src="assets/service/icon-credit-card-pos.svg" width="20" height="20" alt="" /></span><strong>Payroll Management</strong></a>
+            </div>
+          </li>
+          <li class="nav__item">
+            <button class="nav__link nav__link--lg nav__dropdown" type="button" aria-expanded="false" aria-controls="menu-resource">
+              Resource
+              <img src="assets/arrow-down.svg" width="20" height="20" alt="" />
+            </button>
+            <div class="nav__menu" id="menu-resource">
+              <a class="nav__menu-link" href="feature.html"><strong>Features</strong><span>Everything VortixQ can do</span></a>
+              <a class="nav__menu-link" href="integrations.html"><strong>Integrations</strong><span>Connect your favourite tools</span></a>
+              <a class="nav__menu-link" href="team.html"><strong>Our Team</strong><span>The people behind the product</span></a>
+              <a class="nav__menu-link" href="contact.html"><strong>Contact Us</strong><span>Talk to our team</span></a>
+            </div>
+          </li>
+          <li><a href="pricing.html" class="nav__link">Pricing</a></li>
+        </ul>
+      <div class="nav__actions">
+        <a href="signin.html" class="btn h3-btn--dark">Start free Trial</a>
+        <a href="contact.html" class="btn h3-btn--line">Book a Demo</a>
+      </div>
+      <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul class="mobile-menu__links">
+        <li class="mobile-menu__group">
+          <details>
+            <summary>Home</summary>
+            <ul class="home-cards">
+              <li><a href="index.html"><img src="assets/menu/home-1.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 1</strong></a></li>
+              <li><a href="home-2.html"><img src="assets/menu/home-2.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 2</strong></a></li>
+              <li><a href="home-3.html" aria-current="page"><img src="assets/menu/home-3.jpg" width="440" height="550" alt="" loading="lazy" decoding="async" /><strong>Home 3</strong></a></li>
+            </ul>
+          </details>
+        </li>
+        <li><a href="about.html">About Us</a></li>
+        <li class="mobile-menu__group">
+          <details>
+            <summary>Services</summary>
+            <ul>
+              <li><a href="services.html">All Services</a></li>
+              <li><a href="service-details.html?service=sales-automation">Sales Automation</a></li>
+              <li><a href="service-details.html?service=lead-management">Lead Management</a></li>
+              <li><a href="service-details.html?service=recruiting-systems">Recruiting Systems</a></li>
+              <li><a href="service-details.html?service=customer-data-platform">Customer Data Platform</a></li>
+              <li><a href="service-details.html?service=payroll-management">Payroll Management</a></li>
+            </ul>
+          </details>
+        </li>
+        <li class="mobile-menu__group">
+          <details>
+            <summary>Resource</summary>
+            <ul>
+              <li><a href="feature.html">Features</a></li>
+              <li><a href="integrations.html">Integrations</a></li>
+              <li><a href="team.html">Our Team</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </details>
+        </li>
+        <li><a href="pricing.html">Pricing</a></li>
+      </ul>
+      <div class="mobile-menu__actions">
+        <a href="contact.html" class="btn btn--outline-soft">Book a Demo</a>
+        <a href="signin.html" class="btn btn--dark">Start free Trial</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="h3-hero">
+      <div class="h3-hero__bg" aria-hidden="true"><i></i></div>
+      <div class="h3-hero__inner">
+        <div class="h3-hero__copy">
+          <h1>Powering the Future AI <br />Intelligent <span style="white-space:nowrap">Automation <img class="h3-star" src="assets/home3/asterisk.svg" width="45" height="43" alt="" /></span></h1>
+          <p>AI-driven solutions that streamline workflows, boost efficiency, and scale your business.</p>
+          <div class="h3-hero__cta">
+            <a class="btn h3-btn--blue" href="contact.html">Book a demo</a>
+            <a class="btn h3-btn--glass" href="signin.html">Start for free</a>
+          </div>
+          <div class="h3-users">
+            <span class="h3-users__faces"><img src="assets/home3/face-1.jpg" width="40" height="40" alt="" /><img src="assets/home3/face-2.jpg" width="40" height="40" alt="" /><img src="assets/home3/face-3.jpg" width="40" height="40" alt="" /></span>
+            <p><strong>20K+</strong><span>Active User</span></p>
+          </div>
+        </div>
+        <div class="h3-artwrap">
+          <div class="h3-art" aria-hidden="true">
+            <img class="h3-art__circle" src="assets/home3/circle.svg" width="460" height="460" alt="" />
+            <img class="h3-art__lower" src="assets/home3/phone-lower.png" width="460" height="460" alt="" />
+            <img class="h3-art__phone" src="assets/home3/phone.png" width="460" height="456" alt="" fetchpriority="high" />
+            <div class="h3-float h3-float--dl"><div class="h3-dl">
+              <p><span>Total Download</span><strong>1.2m</strong></p>
+              <div><span class="h3-dl__btn"><img src="assets/home3/download-dark.svg" width="18" height="18" alt="" /></span><span class="h3-dots"><i></i><i></i><i></i><i></i></span></div>
+            </div></div>
+            <div class="h3-float h3-float--grow">
+              <p class="h3-grow__title"><img src="assets/home3/chart.svg" width="16" height="16" alt="" />Grow our Company</p>
+              <p class="h3-grow__row"><strong>10.525</strong><em>+15.2%</em></p>
+              <span class="h3-bar"><i></i></span>
+              <p class="h3-grow__day">Todays</p>
+              <p class="h3-grow__num">7860 Visitor</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="h3-brands">
+      <h2>Trusted by <span>20,000+</span> Customers Across Europe</h2>
+      <section class="logos" aria-label="Trusted by">
+      <div class="logos__track">
+      <div class="logos__cell">
+        <div class="company" style="gap: 6.667px">
+          <span class="pixel-mark" aria-hidden="true">
+            <i style="--r:3;--c:3;opacity:1"></i>
+            <i style="--r:4;--c:3;opacity:.6"></i>
+            <i style="--r:4;--c:4;opacity:.32"></i>
+            <i style="--r:4;--c:5;opacity:.07"></i>
+            <i style="--r:4;--c:2;opacity:.32"></i>
+            <i style="--r:4;--c:1;opacity:.07"></i>
+            <i style="--r:5;--c:3;opacity:.32"></i>
+            <i style="--r:5;--c:2;opacity:.07"></i>
+            <i style="--r:5;--c:4;opacity:.07"></i>
+            <i style="--r:6;--c:3;opacity:.07"></i>
+            <i style="--r:3;--c:2;opacity:.6"></i>
+            <i style="--r:3;--c:1;opacity:.32"></i>
+            <i style="--r:3;--c:0;opacity:.07"></i>
+            <i style="--r:3;--c:4;opacity:.6"></i>
+            <i style="--r:3;--c:5;opacity:.32"></i>
+            <i style="--r:3;--c:6;opacity:.07"></i>
+            <i style="--r:2;--c:3;opacity:.6"></i>
+            <i style="--r:2;--c:2;opacity:.32"></i>
+            <i style="--r:1;--c:2;opacity:.07"></i>
+            <i style="--r:2;--c:1;opacity:.07"></i>
+            <i style="--r:2;--c:4;opacity:.32"></i>
+            <i style="--r:1;--c:4;opacity:.07"></i>
+            <i style="--r:2;--c:5;opacity:.07"></i>
+            <i style="--r:1;--c:3;opacity:.32"></i>
+            <i style="--r:0;--c:3;opacity:.07"></i>
+          </span>
+          <img src="assets/pictelai-text.svg" width="90" height="40" alt="PictelAI" loading="lazy" decoding="async" />
+        </div>
+      </div>
+      <div class="logos__cell">
+        <div class="company">
+          <img src="assets/radius-mark.svg" width="33.3333" height="40" alt="" loading="lazy" decoding="async" />
+          <img src="assets/radius-text.svg" width="68.3333" height="40" alt="Radius" loading="lazy" decoding="async" />
+        </div>
+      </div>
+      <div class="logos__cell">
+        <div class="company" style="gap: 6.667px">
+          <img src="assets/coreos-mark.svg" width="35" height="40" alt="" loading="lazy" decoding="async" />
+          <img src="assets/coreos-text.svg" width="79.1667" height="40" alt="CoreOS" loading="lazy" decoding="async" />
+        </div>
+      </div>
+      <div class="logos__cell">
+        <div class="company">
+          <img src="assets/eightball-mark.svg" width="33.3333" height="40" alt="" loading="lazy" decoding="async" />
+          <img src="assets/eightball-text.svg" width="84.1667" height="40" alt="Eightball" loading="lazy" decoding="async" />
+        </div>
+      </div>
+      <div class="logos__cell">
+        <div class="company">
+          <img src="assets/45deg-mark.svg" width="20" height="40" alt="" loading="lazy" decoding="async" />
+          <img src="assets/45deg-text.svg" width="128.333" height="40" alt="45 Degrees" loading="lazy" decoding="async" />
+        </div>
+      </div>
+      </div>
+    </section>
+    </section>
+
+    <section class="h3-services h3-wrap">
+      <h2>Built for Business <br />Effortlessly Intuitive Services</h2>
+      <div class="h3-services__show">
+          <article class="svc-col">
+            <div class="svc-item">
+              <div class="svc-item__head">
+                <span class="svc-icon"><img src="assets/home3/icon-data.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span>
+                <h3 class="svc-item__title"><a href="service-details.html?service=data-analysis">Data Analysis</a></h3>
+              </div>
+              <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
+            </div>
+            <img class="h3-shot" src="assets/home3/analysis.jpg" width="1120" height="747" alt="Charts and checklists over a laptop" loading="lazy" decoding="async" />
+          </article>
+          <article class="svc-col">
+            <div class="svc-item">
+              <div class="svc-item__head">
+                <span class="svc-icon"><img src="assets/home3/icon-idea.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span>
+                <h3 class="svc-item__title"><a href="service-details.html?service=knowledge-base-tools">Knowledge Base Tools</a></h3>
+              </div>
+              <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
+            </div>
+            <img class="h3-shot" src="assets/home3/knowledge.jpg" width="1120" height="747" alt="Hand pointing at growth arrows and technology icons" loading="lazy" decoding="async" />
+          </article>
+      </div>
+      <div class="h3-services__grid">
+          <article class="svc-item svc-item--card">
+              <div class="svc-item__head">
+                <span class="svc-icon"><img src="assets/home3/icon-sale.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span>
+                <h3 class="svc-item__title"><a href="service-details.html?service=sales-automation">Sales Automation</a></h3>
+              </div>
+              <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
+          </article>
+          <article class="svc-item svc-item--card">
+              <div class="svc-item__head">
+                <span class="svc-icon"><img src="assets/home3/icon-restore.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span>
+                <h3 class="svc-item__title"><a href="service-details.html?service=customer-data-platform">Customer Data Platform</a></h3>
+              </div>
+              <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
+          </article>
+          <article class="svc-item svc-item--card">
+              <div class="svc-item__head">
+                <span class="svc-icon"><img src="assets/home3/icon-card.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span>
+                <h3 class="svc-item__title"><a href="service-details.html?service=payroll-management">Payroll Management</a></h3>
+              </div>
+              <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
+          </article>
+          <article class="svc-item svc-item--card">
+              <div class="svc-item__head">
+                <span class="svc-icon"><img src="assets/home3/icon-lead.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span>
+                <h3 class="svc-item__title"><a href="service-details.html?service=lead-management">Lead Management</a></h3>
+              </div>
+              <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
+          </article>
+          <article class="svc-item svc-item--card">
+              <div class="svc-item__head">
+                <span class="svc-icon"><img src="assets/home3/icon-job.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span>
+                <h3 class="svc-item__title"><a href="service-details.html?service=recruiting-systems">Recruiting Systems</a></h3>
+              </div>
+              <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
+          </article>
+          <article class="svc-item svc-item--card">
+              <div class="svc-item__head">
+                <span class="svc-icon"><img src="assets/home3/icon-api.svg" width="28" height="28" alt="" loading="lazy" decoding="async" /></span>
+                <h3 class="svc-item__title"><a href="service-details.html?service=api-platforms">API Platforms</a></h3>
+              </div>
+              <p class="svc-item__text">Save your own templates that your team can insert or use to generate content.</p>
+          </article>
+      </div>
+    </section>
+
+    <section class="h3-intg h3-wrap">
+      <div class="h3-split">
+        <h2>Integrated with the <br />tools you love</h2>
+        <p>Our free recruiting software helps you hire faster and more efficiently. Learn how to create job ads that really work.</p>
+      </div>
+      <div class="h3-intg__panel" aria-hidden="true">
+        <div class="h3-map">
+          <div class="h3-map__lines"><img src="assets/home3/line-Vector.svg" alt="" style="left:1.012%;top:48.974%;width:39.685%;height:2.056%" /><img src="assets/home3/line-Vector1.svg" alt="" style="left:1.012%;top:25.056%;width:39.685%;height:25.860%" /><img src="assets/home3/line-Vector2.svg" alt="" style="left:1.012%;top:6.981%;width:39.685%;height:37.523%" /><img src="assets/home3/line-Vector3.svg" alt="" style="left:1.012%;top:55.267%;width:39.685%;height:37.523%" /><img src="assets/home3/line-Vector4.svg" alt="" style="left:1.012%;top:48.855%;width:39.685%;height:25.860%" /><img class="h3-dash" src="assets/home3/dash-1.svg" alt="" style="left:1.012%;top:49.657%;width:39.492%;height:0.458%" /><img class="h3-dash" src="assets/home3/dash-2.svg" alt="" style="left:1.012%;top:25.858%;width:39.685%;height:24.256%" /><img class="h3-dash" src="assets/home3/dash-3.svg" alt="" style="left:1.012%;top:7.779%;width:39.685%;height:35.927%" /><img class="h3-dash" src="assets/home3/dash-4.svg" alt="" style="left:1.012%;top:49.657%;width:39.685%;height:24.256%" /><img class="h3-dash" src="assets/home3/dash-5.svg" alt="" style="left:1.012%;top:56.065%;width:39.685%;height:35.927%" /><img class="h3-pulse" src="assets/home3/pulse.svg" alt="" style="left:36.755%;top:6.865%;width:3.519%;height:0.458%" /><img class="h3-pulse" src="assets/home3/pulse.svg" alt="" style="left:6.647%;top:25.858%;width:3.519%;height:0.458%" /><img class="h3-pulse" src="assets/home3/pulse.svg" alt="" style="left:-1.760%;top:73.455%;width:3.519%;height:0.458%" /><img class="h3-pulse" src="assets/home3/pulse.svg" alt="" style="left:34.213%;top:55.835%;width:3.519%;height:0.458%" /><svg class="h3-flow" viewBox="0 0 1023 437" fill="none"><path d="M406 0H0V9H406V0Z" pathLength="100" style="--d:0" transform="matrix(0.9999 0 0 0.9983 10.35 214.02)" /><path d="M406 108.5H379.508C338.538 108.5 300.917 88.497 281.706 56.5C262.497 24.503 224.874 4.5 183.906 4.5H0" pathLength="100" style="--d:1" transform="matrix(0.9999 0 0 1.0001 10.35 109.49)" /><path d="M406 159.5C366.434 159.5 330.158 140.023 311.909 108.981L281.843 57.8379C262.576 25.0638 224.276 4.5 182.502 4.5H0" pathLength="100" style="--d:2" transform="matrix(0.9999 0 0 0.9999 10.35 30.51)" /><path d="M406 4.5C366.434 4.5 330.158 23.977 311.909 55.019L281.843 106.162C262.576 138.936 224.276 159.5 182.502 159.5H0" pathLength="100" style="--d:3" transform="matrix(0.9999 0 0 0.9999 10.35 241.52)" /><path d="M406 4.5H379.508C338.538 4.5 300.917 24.503 281.706 56.5C262.497 88.497 224.874 108.5 183.906 108.5H0" pathLength="100" style="--d:4" transform="matrix(0.9999 0 0 1.0001 10.35 213.50)" /></svg></div>
+          <div class="h3-map__lines h3-map__lines--right"><img src="assets/home3/line-Vector.svg" alt="" style="left:1.012%;top:48.974%;width:39.685%;height:2.056%" /><img src="assets/home3/line-Vector1.svg" alt="" style="left:1.012%;top:25.056%;width:39.685%;height:25.860%" /><img src="assets/home3/line-Vector2.svg" alt="" style="left:1.012%;top:6.981%;width:39.685%;height:37.523%" /><img src="assets/home3/line-Vector3.svg" alt="" style="left:1.012%;top:55.267%;width:39.685%;height:37.523%" /><img src="assets/home3/line-Vector4.svg" alt="" style="left:1.012%;top:48.855%;width:39.685%;height:25.860%" /><img class="h3-dash" src="assets/home3/dash-1.svg" alt="" style="left:1.012%;top:49.657%;width:39.492%;height:0.458%" /><img class="h3-dash" src="assets/home3/dash-2.svg" alt="" style="left:1.012%;top:25.858%;width:39.685%;height:24.256%" /><img class="h3-dash" src="assets/home3/dash-3.svg" alt="" style="left:1.012%;top:7.779%;width:39.685%;height:35.927%" /><img class="h3-dash" src="assets/home3/dash-4.svg" alt="" style="left:1.012%;top:49.657%;width:39.685%;height:24.256%" /><img class="h3-dash" src="assets/home3/dash-5.svg" alt="" style="left:1.012%;top:56.065%;width:39.685%;height:35.927%" /><img class="h3-pulse" src="assets/home3/pulse.svg" alt="" style="left:36.755%;top:6.865%;width:3.519%;height:0.458%" /><img class="h3-pulse" src="assets/home3/pulse.svg" alt="" style="left:6.647%;top:25.858%;width:3.519%;height:0.458%" /><img class="h3-pulse" src="assets/home3/pulse.svg" alt="" style="left:-1.760%;top:73.455%;width:3.519%;height:0.458%" /><img class="h3-pulse" src="assets/home3/pulse.svg" alt="" style="left:34.213%;top:55.835%;width:3.519%;height:0.458%" /><svg class="h3-flow" viewBox="0 0 1023 437" fill="none"><path d="M406 0H0V9H406V0Z" pathLength="100" style="--d:0" transform="matrix(0.9999 0 0 0.9983 10.35 214.02)" /><path d="M406 108.5H379.508C338.538 108.5 300.917 88.497 281.706 56.5C262.497 24.503 224.874 4.5 183.906 4.5H0" pathLength="100" style="--d:1" transform="matrix(0.9999 0 0 1.0001 10.35 109.49)" /><path d="M406 159.5C366.434 159.5 330.158 140.023 311.909 108.981L281.843 57.8379C262.576 25.0638 224.276 4.5 182.502 4.5H0" pathLength="100" style="--d:2" transform="matrix(0.9999 0 0 0.9999 10.35 30.51)" /><path d="M406 4.5C366.434 4.5 330.158 23.977 311.909 55.019L281.843 106.162C262.576 138.936 224.276 159.5 182.502 159.5H0" pathLength="100" style="--d:3" transform="matrix(0.9999 0 0 0.9999 10.35 241.52)" /><path d="M406 4.5H379.508C338.538 4.5 300.917 24.503 281.706 56.5C262.497 88.497 224.874 108.5 183.906 108.5H0" pathLength="100" style="--d:4" transform="matrix(0.9999 0 0 1.0001 10.35 213.50)" /></svg></div>
+          <span class="h3-ring h3-ring--1" style="left:31.378%;top:6.522%;width:37.243%;height:87.185%"></span><span class="h3-ring h3-ring--2" style="left:35.679%;top:16.590%;width:28.641%;height:67.048%"></span>
+          <span class="h3-ring h3-hub" style="left:41.544%;top:30.320%;width:16.911%;height:39.588%"><span class="h3-hub__mark"><img src="assets/home2/mark.svg" width="31" height="27" alt="" /></span><img src="assets/home3/wordmark.svg" width="83" height="21" alt="" /></span>
+          <span class="h3-node" style="left:0.049%;top:0.000%;width:6.843%;height:16.018%;--d:1"><img src="assets/home3/node-1.svg" alt="" /></span><span class="h3-node" style="left:14.272%;top:17.391%;width:8.211%;height:19.222%;--d:2"><img src="assets/home3/node-2.svg" alt="" /></span><span class="h3-node" style="left:5.083%;top:42.105%;width:6.843%;height:16.018%;--d:3"><img src="assets/home3/node-3.svg" alt="" /></span><span class="h3-node" style="left:20.381%;top:58.467%;width:9.091%;height:21.281%;--d:4"><img src="assets/home3/node-4.svg" alt="" /></span><span class="h3-node" style="left:0.049%;top:83.753%;width:6.843%;height:16.018%;--d:5"><img src="assets/home3/node-5.svg" alt="" /></span><span class="h3-node" style="left:93.060%;top:0.000%;width:6.843%;height:16.018%;--d:1"><img src="assets/home3/node-1.svg" alt="" /></span><span class="h3-node" style="left:78.348%;top:17.048%;width:7.918%;height:18.535%;--d:2"><img src="assets/home3/node-2.svg" alt="" /></span><span class="h3-node" style="left:86.804%;top:42.105%;width:6.843%;height:16.018%;--d:3"><img src="assets/home3/node-3.svg" alt="" /></span><span class="h3-node" style="left:70.577%;top:58.352%;width:8.798%;height:20.595%;--d:4"><img src="assets/home3/node-4.svg" alt="" /></span><span class="h3-node" style="left:93.060%;top:83.753%;width:6.843%;height:16.018%;--d:5"><img src="assets/home3/node-5.svg" alt="" /></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="personas" aria-label="Who it's for">
+      <h2>Powering Productivity Across your Workplace</h2>
+      <div class="personas__row">
+        <figure class="persona persona--featured">
+          <div class="testimonial">
+            <div class="testimonial__photo">
+              <img class="testimonial__img testimonial__img--cover" src="assets/persona-executive.jpg" alt="Jenny Wilson" loading="lazy" decoding="async" />
+              <span class="testimonial__badge" style="background:#ff630b"><img src="assets/persona-logo-orange.svg" width="44" height="44" alt="" loading="lazy" decoding="async" /></span>
+            </div>
+            <blockquote class="testimonial__quote">
+              <span class="testimonial__mark" aria-hidden="true">“</span>
+              <p>VortixQ gives our leadership team one live view of every department. We spot issues weeks earlier and make calls with real numbers instead of gut feel — it has changed how we run the business.</p>
+              <span class="testimonial__mark testimonial__mark--end" aria-hidden="true">“</span>
+            </blockquote>
+            <div class="testimonial__author">
+              <cite>Jenny Wilson</cite>
+              <span>Chief Operating Officer</span>
+            </div>
+          </div>
+          <figcaption class="persona__caption">
+            <span class="persona__label">Executives</span>
+            <span class="persona__desc">Get a real-time view of performance across every team, and make confident calls faster.</span>
+          </figcaption>
+        </figure>
+        <figure class="persona persona--featured">
+          <div class="testimonial">
+            <div class="testimonial__photo">
+              <img class="testimonial__img testimonial__img--cover" src="assets/persona-hr.jpg" alt="Esther Howard" loading="lazy" decoding="async" />
+              <span class="testimonial__badge" style="background:#007dfc"><img src="assets/persona-logo-blue.svg" width="44" height="44" alt="" loading="lazy" decoding="async" /></span>
+            </div>
+            <blockquote class="testimonial__quote">
+              <span class="testimonial__mark" aria-hidden="true">“</span>
+              <p>Reviews, check-ins and growth plans used to live in five different tools. Now they live in one place our people actually enjoy using, and our managers finally have time to coach.</p>
+              <span class="testimonial__mark testimonial__mark--end" aria-hidden="true">“</span>
+            </blockquote>
+            <div class="testimonial__author">
+              <cite>Esther Howard</cite>
+              <span>VP of People</span>
+            </div>
+          </div>
+          <figcaption class="persona__caption">
+            <span class="persona__label">HR Leaders</span>
+            <span class="persona__desc">Run reviews, check-ins and growth plans in one place your people actually enjoy using.</span>
+          </figcaption>
+        </figure>
+        <figure class="persona persona--featured is-open">
+          <div class="testimonial">
+            <div class="testimonial__photo">
+              <img class="testimonial__img" src="assets/persona-manager.jpg" alt="Cody Fisher" loading="lazy" decoding="async" />
+              <img class="testimonial__logo" src="assets/persona-logo-purple.svg" width="65.2594" height="65.2594" alt="" loading="lazy" decoding="async" />
+            </div>
+            <blockquote class="testimonial__quote">
+              <span class="testimonial__mark" aria-hidden="true">“</span>
+              <p>Lattice is central to performance and career development at Brex — whether for quarterly check-ins or growth talks, its intuitive design and AI-powered insights help managers support their teams and empower employees to focus on the work that matters most to their growth.</p>
+              <span class="testimonial__mark testimonial__mark--end" aria-hidden="true">“</span>
+            </blockquote>
+            <div class="testimonial__author">
+              <cite>Cody Fisher</cite>
+              <span>Chief People Officer</span>
+            </div>
+          </div>
+          <figcaption class="persona__caption">
+            <span class="persona__label">Managers</span>
+            <span class="persona__desc">Empower your team to work faster, exceed quota, and achieve business results.</span>
+          </figcaption>
+        </figure>
+        <figure class="persona persona--featured">
+          <div class="testimonial">
+            <div class="testimonial__photo">
+              <img class="testimonial__img testimonial__img--cover" src="assets/persona-ceo.jpg" alt="Robert Fox" loading="lazy" decoding="async" />
+              <span class="testimonial__badge" style="background:#0e1534"><img src="assets/persona-logo-navy.svg" width="44" height="44" alt="" loading="lazy" decoding="async" /></span>
+            </div>
+            <blockquote class="testimonial__quote">
+              <span class="testimonial__mark" aria-hidden="true">“</span>
+              <p>Every plan we make now starts in VortixQ. We can test a what-if in minutes, see the impact across the company, and align everyone around the same goals before we commit.</p>
+              <span class="testimonial__mark testimonial__mark--end" aria-hidden="true">“</span>
+            </blockquote>
+            <div class="testimonial__author">
+              <cite>Robert Fox</cite>
+              <span>Founder & CEO</span>
+            </div>
+          </div>
+          <figcaption class="persona__caption">
+            <span class="persona__label">CEO, Founder</span>
+            <span class="persona__desc">Align the whole company around goals, and see the impact of every plan before you commit.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="h3-facts">
+      <div class="h3-wrap">
+        <div class="h3-split">
+          <h2>Dedicated SaaS Experts <br />with Deep Industry insight.</h2>
+          <p>Our dedicated SaaS experts leverage deep industry insight to design scalable, high-performing solutions that help businesses streamline operations and accelerate growth.</p>
+        </div>
+        <div class="h3-stats">
+          <div class="h3-stat"><span class="h3-stat__icon h3-stat__icon--1"><img src="assets/home3/stat-1.svg" width="40" height="40" alt="" loading="lazy" decoding="async" /></span><p><strong>15,000+</strong><span>Customers</span></p></div>
+          <span class="h3-stat__sep" aria-hidden="true"><img src="assets/home3/repeat.svg" width="24" height="24" alt="" /></span>
+          <div class="h3-stat"><span class="h3-stat__icon h3-stat__icon--2"><img src="assets/home3/stat-2.svg" width="40" height="40" alt="" loading="lazy" decoding="async" /></span><p><strong>8000+</strong><span>Interactions</span></p></div>
+          <span class="h3-stat__sep" aria-hidden="true"><img src="assets/home3/repeat.svg" width="24" height="24" alt="" /></span>
+          <div class="h3-stat"><span class="h3-stat__icon h3-stat__icon--3"><img src="assets/home3/stat-3.svg" width="40" height="40" alt="" loading="lazy" decoding="async" /></span><p><strong>30000+</strong><span>Hour Save</span></p></div>
+          <span class="h3-stat__sep" aria-hidden="true"><img src="assets/home3/repeat.svg" width="24" height="24" alt="" /></span>
+          <div class="h3-stat"><span class="h3-stat__icon h3-stat__icon--3"><img src="assets/home3/stat-3.svg" width="40" height="40" alt="" loading="lazy" decoding="async" /></span><p><strong>99.5%</strong><span>Total engagement</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="h3-suite h3-wrap">
+      <div class="h3-photowrap">
+        <div class="h3-photo">
+          <img class="h3-photo__img" src="assets/home3/suite.jpg" width="1100" height="733" alt="Man working on a laptop in a yellow chair" loading="lazy" decoding="async" />
+          <div class="h3-float h3-photo__dl" aria-hidden="true"><div class="h3-dl h3-dl--blue">
+            <p><span>Total Download</span><strong>1.2m</strong></p>
+            <div><span class="h3-dl__btn"><img src="assets/home3/download.svg" width="18" height="18" alt="" /></span><span class="h3-dots"><i></i><i></i><i></i><i></i></span></div>
+          </div></div>
+          <a class="h3-play" href="assets/video/product-demo.mp4"><span><img src="assets/home3/play.svg" width="18" height="18" alt="" /></span>How its work</a>
+        </div>
+      </div>
+      <div class="h3-suite__text">
+        <h2>A Suite of Products for <br />all Practice areas</h2>
+        <p>Stacker makes it easy to build customer portals, CRMs, internal tools, and other business applications for your team. In minutes, not months.</p>
+        <div class="h3-suite__cta">
+          <a class="btn h3-btn--dark" href="signin.html">Get Started Free</a>
+          <a class="btn h3-btn--line" href="feature.html">Learn more</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="h2-faq h3-wrap">
+      <div class="h2-faq__panel">
+        <div class="h2-faq__head">
+          <h2>Frequently <br />Asked Question</h2>
+          <div>
+            <p>As we couldn't find anything on the market that checked those boxes, we decided to build our own recruiting software. Our tool is easy to set up.</p>
+            <a class="btn btn--primary" href="signin.html">Get Started Free</a>
+          </div>
+        </div>
+        <div class="h2-faq__list">
+          <div class="h2-qa">
+            <h3><button type="button" aria-expanded="false" aria-controls="qa-0" id="qa-0-btn">What is an Applicant Tracking System<span class="h2-qa__icon"><img src="assets/home2/plus.svg" width="20" height="20" alt="" loading="lazy" decoding="async" /><img src="assets/home2/minus.svg" width="20" height="20" alt="" loading="lazy" decoding="async" /></span></button></h3>
+            <div class="h2-qa__panel" id="qa-0" role="region" aria-labelledby="qa-0-btn"><div><p>An Applicant Tracking System keeps every job post, application and interview in one place, so your team can hire faster and never lose a good candidate.</p></div></div>
+          </div>
+          <div class="h2-qa is-open">
+            <h3><button type="button" aria-expanded="true" aria-controls="qa-1" id="qa-1-btn">Can I post jobs to multiple sites?<span class="h2-qa__icon"><img src="assets/home2/plus.svg" width="20" height="20" alt="" loading="lazy" decoding="async" /><img src="assets/home2/minus.svg" width="20" height="20" alt="" loading="lazy" decoding="async" /></span></button></h3>
+            <div class="h2-qa__panel" id="qa-1" role="region" aria-labelledby="qa-1-btn"><div><p>Yes. You can publish your job postings to multiple job boards and social platforms with a single click.</p></div></div>
+          </div>
+          <div class="h2-qa">
+            <h3><button type="button" aria-expanded="false" aria-controls="qa-2" id="qa-2-btn">Can I track candidates through each hiring stage?<span class="h2-qa__icon"><img src="assets/home2/plus.svg" width="20" height="20" alt="" loading="lazy" decoding="async" /><img src="assets/home2/minus.svg" width="20" height="20" alt="" loading="lazy" decoding="async" /></span></button></h3>
+            <div class="h2-qa__panel" id="qa-2" role="region" aria-labelledby="qa-2-btn"><div><p>Yes. Every candidate moves through a clear pipeline, from first application to signed offer, and your whole team sees the same status.</p></div></div>
+          </div>
+          <div class="h2-qa">
+            <h3><button type="button" aria-expanded="false" aria-controls="qa-3" id="qa-3-btn">Can I post jobs to multiple platforms at once?<span class="h2-qa__icon"><img src="assets/home2/plus.svg" width="20" height="20" alt="" loading="lazy" decoding="async" /><img src="assets/home2/minus.svg" width="20" height="20" alt="" loading="lazy" decoding="async" /></span></button></h3>
+            <div class="h2-qa__panel" id="qa-3" role="region" aria-labelledby="qa-3-btn"><div><p>Yes. Write the post once, choose your platforms, and VortixQ publishes and updates it everywhere together.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="h3-blog h3-wrap">
+      <div class="h3-blog__head">
+        <h2>Your Insight news Runway</h2>
+        <a class="btn h3-btn--soft" href="blogs.html">See More</a>
+      </div>
+      <div class="h3-blog__grid">
+        <article class="h3-post">
+          <img class="h3-post__img" src="assets/home3/blog-1.jpg" width="720" height="420" alt="" loading="lazy" decoding="async" />
+          <h3><a href="blog-details.html">Sending International wires though Paument</a></h3>
+          <span class="h3-post__more">Read the Story</span>
+        </article>
+        <article class="h3-post">
+          <img class="h3-post__img" src="assets/home3/blog-2.jpg" width="720" height="420" alt="" loading="lazy" decoding="async" />
+          <h3><a href="blog-details.html">Sending International wires though Paument</a></h3>
+          <span class="h3-post__more">Read the Story</span>
+        </article>
+        <article class="h3-post">
+          <img class="h3-post__img" src="assets/home3/blog-3.jpg" width="720" height="420" alt="" loading="lazy" decoding="async" />
+          <h3><a href="blog-details.html">Sending International wires though Paument</a></h3>
+          <span class="h3-post__more">Read the Story</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-banner-wrap" aria-labelledby="cta-title">
+      <div class="cta-banner">
+        <div class="cta-banner__text">
+          <div class="cta-banner__copy">
+            <h2 id="cta-title" class="cta-banner__title">Empowering the Future with AI-Driven SaaS</h2>
+            <p class="cta-banner__lead">Unlock smarter workflows, seamless integrations, and next-level growth with our AI-powered software solutions.</p>
+          </div>
+          <a href="integrations.html" class="btn btn--dark cta-banner__btn">See all Integrations</a>
+        </div>
+        <button type="button" class="cta-video" aria-label="Play product video">
+          <img class="cta-video__poster" src="assets/cta/video-poster.png" alt="" loading="lazy" decoding="async" />
+          <span class="cta-video__tint" aria-hidden="true"></span>
+          <span class="cta-video__play" aria-hidden="true"><img src="assets/cta/play.svg" width="14" height="16.3333" alt="" loading="lazy" decoding="async" /></span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__main">
+          <nav class="footer__cols" aria-label="Footer">
+            <div class="footer__col">
+              <h2 class="footer__heading">Quick Links</h2>
+              <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="feature.html">Features</a></li>
+              </ul>
+            </div>
+            <div class="footer__col">
+              <h2 class="footer__heading">Resources</h2>
+              <ul>
+                <li><a href="blogs.html">All Blogs</a></li>
+                <li><a href="team.html">Community</a></li>
+                <li><a href="integrations.html">Documentation</a></li>
+                <li><a href="case-study.html">Case Study</a><span class="footer__tag">Update</span></li>
+                <li><a href="contact.html">Support &amp; Helps</a></li>
+              </ul>
+            </div>
+            <div class="footer__col">
+              <h2 class="footer__heading"><a href="feature.html">Features</a></h2>
+              <ul>
+                <li><a href="feature.html#features">Collaboration</a></li>
+                <li><a href="integrations.html">Integration</a><span class="footer__tag">New</span></li>
+                <li><a href="blogs.html">Insights News</a></li>
+                <li><a href="feature.html#features">Analyze with AI</a></li>
+                <li><a href="feature.html">AI Business Logic</a></li>
+              </ul>
+            </div>
+            <div class="footer__col">
+              <h2 class="footer__heading"><a href="services.html">Services</a></h2>
+              <ul>
+                <li><a href="service-details.html?service=ai-automation">AI Automation</a></li>
+                <li><a href="service-details.html?service=data-analysis">Data Analytics</a><span class="footer__tag">New</span></li>
+                <li><a href="service-details.html?service=payroll-management">Payroll Management</a></li>
+                <li><a href="service-details.html?service=recruiting-systems">Recruiting Systems</a></li>
+                <li><a href="service-details.html?service=lead-management">Lead Management</a></li>
+              </ul>
+            </div>
+          </nav>
+          <img class="footer__wordmark" src="assets/footer/wordmark.svg" width="786.508" height="120.641" alt="VortixQ" loading="lazy" decoding="async" />
+        </div>
+
+        <div class="footer__side">
+          <div class="footer__col">
+            <h2 class="footer__heading">Company</h2>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="blogs.html">Newsroom</a></li>
+              <li><a href="team.html#partners">Partners</a><span class="footer__tag">New</span></li>
+              <li><a href="contact.html">Contact US</a></li>
+            </ul>
+          </div>
+          <div class="footer__connect">
+            <form class="footer__form" novalidate>
+              <label class="sr-only" for="footer-email">Email address</label>
+              <input id="footer-email" class="footer__input" autocomplete="email" type="email" placeholder="Enter email" required />
+              <button type="submit" class="footer__subscribe">Subscribe</button>
+            </form>
+            <ul class="footer__social">
+              <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><img src="assets/footer/facebook.svg" width="16.6667" height="16.6667" alt="" loading="lazy" decoding="async" /></a></li>
+              <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="assets/footer/instagram.svg" width="16.666" height="16.666" alt="" loading="lazy" decoding="async" /></a></li>
+              <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><img src="assets/footer/tiktok.svg" width="13.3333" height="15" alt="" loading="lazy" decoding="async" /></a></li>
+              <li><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><img src="assets/footer/youtube.svg" width="18.1006" height="15" alt="" loading="lazy" decoding="async" /></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>©2025 – VortixQ All Rights Reserved.</p>
+        <ul class="footer__legal">
+          <li><a href="terms.html">Term and Conditions</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="layout.js"></script>
+  <script src="site.js?v=4"></script>
+  <script src="home-3.js"></script>
+  <script src="vendor/gsap/gsap.min.js"></script>
+  <script src="vendor/gsap/ScrollTrigger.min.js"></script>
+  <script src="motion.js"></script>
+  <script src="animate.js"></script>
+</body>
+</html>
